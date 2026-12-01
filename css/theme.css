@@ -1,0 +1,57 @@
+/* Reading preference is applied before the main stylesheet loads. */
+.footer-bottom{flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.footer-bottom>span{flex:1 1 18rem}
+.footer-bottom button{margin:0}
+[data-theme-toggle]{display:inline-flex;align-items:center;gap:.45rem}
+[data-theme-toggle]::before{content:"";width:.85rem;height:.85rem;border:1px solid currentColor;border-radius:50%;background:linear-gradient(90deg,transparent 50%,currentColor 50%)}
+[data-theme-toggle][aria-pressed="true"]{color:#f4d6a1;border-color:#a38d69}
+html[data-theme="light"]{color-scheme:light}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --cream:#14221e;--ink:#efece1;--forest:#e2e8d6;--muted:#b6c4b8;--line:#4b5d50;
+  --pista:#d3c7a7;--orange:#f2b985;--pine:#e1e8d7;--hc-bronze:#efbe8a;
+  --reading-panel:#22342d;--reading-control:#1a2a23;--reading-gold:#edc28e;
+}
+html[data-theme="dark"] body{background:var(--cream);color:var(--ink)}
+html[data-theme="dark"] .site-header{background:#182a22f5;border-color:var(--line)}
+html[data-theme="dark"] .brand{color:#f4ecda}
+html[data-theme="dark"] .brand b,html[data-theme="dark"] .brand small{color:#e7c391}
+html[data-theme="dark"] .site-header .brand img{filter:drop-shadow(0 0 2px #f0d39355)}
+html[data-theme="dark"] .footer-brand em{color:#ecd0a2}
+html[data-theme="dark"] #main-nav{background:#273e32}
+html[data-theme="dark"] .atlas-hero .hero-actions .button{background:#f6deb1;border-color:#f6deb1;color:#23382c}
+html[data-theme="dark"] .atlas-hero .hero-actions .text-button{color:#fff8e9}
+html[data-theme="dark"] .atlas-hero .cinema-search input{background:transparent;border:0;color:#fff8ed}
+html[data-theme="dark"] .atlas-hero .cinema-search button{background:#345449;color:#fff5e0;border-color:#768a79}
+html[data-theme="dark"] .eyebrow,html[data-theme="dark"] :is(.record-status,.source-class,.atlas-paths small,.about-values span,.feature-number,.trail-links>a>span,.history-date,.story-tile span,.image-credit>a,.connect-links small,.share-button){color:var(--reading-gold)}
+html[data-theme="dark"] :is(.discovery-strip,.story-tile,.photo-editorial,.filters,.history-filter,.visit-card,.fort-gallery-section,.map-layout,.map-start,.map-toolbar,.map-status,.creator-profile,.connect-links a,.credit-item,.hc-card,.field-notes,.notice,.related-story-links a,.photography-pending,.essential-info,.layout-features details){background:var(--reading-panel);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] :is(.quick-facts,.atlas-paths,.atlas-paths a,.history-date,.detail-jump,.district-tile,.trail-links a,.about-values article,.references details,.fort-bottom-grid,.hc-distance li,.field-plate,.notebook section,.notebook-list li,.compare-scroll td,.compare-scroll th){border-color:var(--line)}
+html[data-theme="dark"] :is(.discovery-strip strong,.discovery-strip a,.atlas-paths a,.fort-card h3,.trail-links h3,.quick-facts dd,.detail-section summary,.history-content summary,.district-tile h2,.district-tile h3,.map-result button,.creator-profile h2,.connect-links a,.hc-card h3 a,.field-journal h2,.field-journal h3){color:var(--ink)}
+html[data-theme="dark"] :is(.detail-section p,.detail-section li,.history-content p,.story-expanded li,.prose p,.prose li,.editorial-intro p,.card-body>p,.gallery-intro,.intro-reason,.visit-card dt,.quick-facts dt,.quick-facts p,.map-legend,.map-result p,.district-tile p,.district-tile>span,.discovery-strip p,.story-tile p,.trail-links p,.data-note,.small,.about-method p,.creator-profile p,.image-credit,.gallery-photo figcaption,.photo-grid figcaption){color:var(--muted)}
+html[data-theme="dark"] .fort-card .card-body>p:not(.card-location),html[data-theme="dark"] .editorial-intro p:not(.eyebrow),html[data-theme="dark"] .history-content>p:not(.eyebrow){color:var(--muted)}
+html[data-theme="dark"] .fort-card .card-location{color:var(--reading-gold)!important}
+html[data-theme="dark"] :is(.recommendation,.source-note-label){color:#f2d7a8;background:#3a392a}
+html[data-theme="dark"] .difficulty,html[data-theme="dark"] .map-result .difficulty{color:#e4e5d6}
+html[data-theme="dark"] .difficulty>span{color:#efc58b}
+html[data-theme="dark"] :is(.card-bottom a,.plain-link,.text-button,.map-result a,.visit-card a:not(.button),.source-near a,.field-credit a,.field-record,.field-source,.hc-more,.hc-source a,.hc-photo figcaption a,.about-method a,.prose a,.fort-actions>a:not(.button),details[open]>summary){color:var(--reading-gold)}
+html[data-theme="dark"] .story-tile h3,html[data-theme="dark"] .visit-card dd{color:var(--ink)}
+html[data-theme="dark"] .detail-jump{background:var(--cream)}
+html[data-theme="dark"] .detail-jump a{color:var(--muted)}
+html[data-theme="dark"] .detail-jump a[aria-current]{color:var(--reading-gold);border-color:var(--reading-gold)}
+html[data-theme="dark"] :is(.filters,.history-filter,.map-toolbar,.notebook) :is(input:not([type=checkbox]),select,button:not(.button):not([data-remove]):not([data-trip-index])){
+  color:var(--ink);background:var(--reading-control);border-color:#788b77;
+}
+html[data-theme="dark"] .filters input::placeholder,html[data-theme="dark"] .notebook input::placeholder,html[data-theme="dark"] .history-filter input::placeholder{color:#b9c6b7}
+html[data-theme="dark"] :is(.discovery-tools a,.discovery-tools button,.collection-link,.note-chip,.outline-button){color:#efe6cf;background:var(--reading-control);border-color:#8e977c}
+html[data-theme="dark"] .note-chip[aria-pressed=true],html[data-theme="dark"] .favorite[aria-pressed=true]{background:#3a5644;color:#ffdfab}
+html[data-theme="dark"] .button{background:#d8ba86;border-color:#d8ba86;color:#192d23}
+html[data-theme="dark"] .button:hover{background:#efd4a5;color:#14281f}
+html[data-theme="dark"] .map-result.active,html[data-theme="dark"] .map-result.is-selected{background:#304738}
+html[data-theme="dark"] .maptiler-popup{color:#25392c;color-scheme:light}
+html[data-theme="dark"] .maptiler-popup h3,html[data-theme="dark"] .maptiler-popup p,html[data-theme="dark"] .maptiler-popup a{color:#243b30}
+html[data-theme="dark"] .maplibregl-ctrl-group{color-scheme:light}
+html[data-theme="dark"] .notebook button[data-remove],html[data-theme="dark"] .notebook button[data-trip-index]{color:var(--reading-gold)}
+html[data-theme="dark"] .creator-band p:not(.eyebrow){color:#d4ded0}
+html[data-theme="dark"] :is(.quick-facts,.visit-card,.references,.detail-section) a:not(.button){text-underline-offset:.17em}
+html[data-theme="dark"] :is(a,button,input,select,summary):focus-visible{outline-color:#f6ce8a}
+@media(max-width:420px){.footer-bottom{gap:.4rem .65rem}.footer-bottom>span{flex-basis:100%}}

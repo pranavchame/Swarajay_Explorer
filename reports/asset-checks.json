@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "image_files_decoded": 3392,
+  "branded_pages": 329,
+  "share_jpegs_verified": 284,
+  "missing_photographs": [
+    "Bhandardurg",
+    "Panhalekaji Fort"
+  ],
+  "original_logo_byte_identical": true,
+  "errors": []
+}

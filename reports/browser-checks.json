@@ -1,0 +1,436 @@
+{
+  "browser": "Chrome 156 Linux, same-origin local preview",
+  "method": "Actual generated pages in a foreground same-origin Chromium iframe. Width changes and synthetic events are deliberate. Numbers are local navigation timings, not production Core Web Vitals or Lighthouse scores. Swipe was simulated.",
+  "summary": {
+    "passed": 33,
+    "total": 33,
+    "routes": 16,
+    "responsive_checks": 85,
+    "uncaught_after_listeners_attached": 0,
+    "duration_seconds": 43.6,
+    "responsive_overflow_failures": 0
+  },
+  "tests": [
+    {
+      "name": "Homepage contains real loaded hero and nav branding",
+      "ok": true
+    },
+    {
+      "name": "Hero changes photograph, caption and credit",
+      "ok": true
+    },
+    {
+      "name": "Footer motion preference toggles and persists",
+      "ok": true
+    },
+    {
+      "name": "Desktop companion mounts when enabled",
+      "ok": true
+    },
+    {
+      "name": "Desktop companion can be disabled",
+      "ok": true
+    },
+    {
+      "name": "Dark theme toggles",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu toggles, Escape closes and restores focus",
+      "ok": true
+    },
+    {
+      "name": "Companion hidden on mobile",
+      "ok": true
+    },
+    {
+      "name": "Dark theme persists across navigation",
+      "ok": true
+    },
+    {
+      "name": "Directory defaults to editor-selected famous forts and limits DOM cards",
+      "ok": true
+    },
+    {
+      "name": "Directory adds a page of forts",
+      "ok": true
+    },
+    {
+      "name": "Marathi name search",
+      "ok": true
+    },
+    {
+      "name": "Empty results and reset",
+      "ok": true
+    },
+    {
+      "name": "UNESCO filter returns 11 Maharashtra components",
+      "ok": true
+    },
+    {
+      "name": "Alphabetical sorting, district and architecture filters",
+      "ok": true
+    },
+    {
+      "name": "Fort save and visited status update",
+      "ok": true
+    },
+    {
+      "name": "Share card is local and download-ready",
+      "ok": true
+    },
+    {
+      "name": "History chapter bookmark toggles",
+      "ok": true
+    },
+    {
+      "name": "Notebook retains saved, recent, visited and history bookmarks",
+      "ok": true
+    },
+    {
+      "name": "Notebook compares forts",
+      "ok": true
+    },
+    {
+      "name": "Named trip collection accepts a fort",
+      "ok": true
+    },
+    {
+      "name": "Field journal credits and matching image file",
+      "ok": true
+    },
+    {
+      "name": "Gallery lightbox, keyboard, zoom, swipe and focus return",
+      "ok": true
+    },
+    {
+      "name": "Map search without requesting provider tiles",
+      "ok": true
+    },
+    {
+      "name": "Rendered about.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered sources.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered gallery.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered unesco.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered fort-guides.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered districts.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered districts/pune/index.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered tourism-brochure.html",
+      "ok": true
+    },
+    {
+      "name": "Rendered 404.html",
+      "ok": true
+    }
+  ],
+  "navigation_ms": [
+    {
+      "page": "index.html",
+      "dom_content_loaded_ms": 88,
+      "nodes": 735,
+      "observed_lcp_ms": 136
+    },
+    {
+      "page": "forts.html",
+      "dom_content_loaded_ms": 1834,
+      "nodes": 862
+    },
+    {
+      "page": "forts/raigad/index.html",
+      "dom_content_loaded_ms": 762,
+      "nodes": 566
+    },
+    {
+      "page": "history.html",
+      "dom_content_loaded_ms": 866,
+      "nodes": 1653
+    },
+    {
+      "page": "notebook.html?add=raigad",
+      "dom_content_loaded_ms": 832,
+      "nodes": 788
+    },
+    {
+      "page": "field-journal.html",
+      "dom_content_loaded_ms": 832,
+      "nodes": 256
+    },
+    {
+      "page": "maps.html",
+      "dom_content_loaded_ms": 881,
+      "nodes": 2554,
+      "observed_lcp_ms": 1360
+    },
+    {
+      "page": "about.html",
+      "dom_content_loaded_ms": 100,
+      "nodes": 198
+    },
+    {
+      "page": "sources.html",
+      "dom_content_loaded_ms": 1237,
+      "nodes": 1250
+    },
+    {
+      "page": "gallery.html",
+      "dom_content_loaded_ms": 241,
+      "nodes": 1553
+    },
+    {
+      "page": "unesco.html",
+      "dom_content_loaded_ms": 135,
+      "nodes": 322
+    },
+    {
+      "page": "fort-guides.html",
+      "dom_content_loaded_ms": 1227,
+      "nodes": 208
+    },
+    {
+      "page": "districts.html",
+      "dom_content_loaded_ms": 224,
+      "nodes": 369
+    },
+    {
+      "page": "districts/pune/index.html",
+      "dom_content_loaded_ms": 243,
+      "nodes": 859
+    },
+    {
+      "page": "tourism-brochure.html",
+      "dom_content_loaded_ms": 187,
+      "nodes": 209
+    },
+    {
+      "page": "404.html",
+      "dom_content_loaded_ms": 210,
+      "nodes": 132
+    }
+  ],
+  "responsive": [
+    {
+      "page": "index.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "forts.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "forts/raigad/index.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "history.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "notebook.html?add=raigad",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "field-journal.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "maps.html",
+      "widths": [
+        320,
+        360,
+        390,
+        412,
+        768,
+        1024,
+        1440
+      ]
+    },
+    {
+      "page": "about.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "sources.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "gallery.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "unesco.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "fort-guides.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "districts.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "districts/pune/index.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "tourism-brochure.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    },
+    {
+      "page": "404.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ]
+    }
+  ],
+  "contrast_samples": [
+    {
+      "page": "home",
+      "theme": "light",
+      "ratio": 5.03
+    },
+    {
+      "page": "directory",
+      "theme": "dark",
+      "ratio": 9.06
+    },
+    {
+      "page": "field journal",
+      "theme": "light",
+      "ratio": 12.09
+    },
+    {
+      "page": "UNESCO",
+      "theme": "light",
+      "ratio": 6.09
+    },
+    {
+      "page": "field journal",
+      "theme": "dark",
+      "ratio": 11.12
+    },
+    {
+      "page": "UNESCO",
+      "theme": "dark",
+      "ratio": 9.06
+    }
+  ],
+  "observed_layout_issues_before_final_css": {
+    "home": "During resizing, mobile introduction translated beyond the scrollport by up to 7px.",
+    "map": "Long names could exceed the adjacent thumbnail column. Resizing during native page transitions sometimes adds a scrollbar width.",
+    "sources": "Resizing during native page transitions sometimes adds a scrollbar width."
+  },
+  "final_layout_test": "All 85 document-width comparisons passed after allowing responsive transitions to settle. Marked photos and carousels retain intentional internal scrolling."
+}

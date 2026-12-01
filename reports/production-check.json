@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "pages": 329,
+  "dated_pages": 329,
+  "image_entries": 1538,
+  "permanent_redirects": 40,
+  "scope": "Offline file, metadata, graph, image, sitemap, rule and destination/fragment checks. Live Cloudflare response routing, preview scrapers, Search Console and production headers require a deployment.",
+  "errors": []
+}

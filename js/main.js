@@ -6,25 +6,51 @@ window.SW = (() => {
   const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   const normalize = value => String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const readSaved = () => { try { const saved=JSON.parse(localStorage.getItem('swarajya-saved') || '[]'); return Array.isArray(saved)?saved.filter(s=>typeof s==='string'):[]; } catch { return []; } };
-  const query = values => {
-    const needle=normalize(values.q).trim();
-    const saved=readSaved();
-    return forts.filter(f => (!needle || normalize([f.name,f.marathi_name,...f.aliases,f.district,f.region,f.type,f.nearest_city].join(' ')).includes(needle)) &&
-      (!values.district || f.district===values.district) && (!values.region || f.region===values.region) &&
-      (!values.type || f.type===values.type) && (!values.difficulty || (values.difficulty==='unknown' ? !f.difficulty : f.difficulty===values.difficulty)) &&
-      (!values.recommendation || f.recommendation===values.recommendation) && (!values.saved || saved.includes(f.slug))).sort((a,b)=>values.sort==='district' ? a.district.localeCompare(b.district)||a.name.localeCompare(b.name) : a.name.localeCompare(b.name));
+  const keys = ['q','district','region','type','difficulty','sort','recommendation','collection','feature','city'];
+  const byName = (a,b) => a.name.localeCompare(b.name);
+  const recommendation = ['Most Recommended','Must Visit','Recommended','Visit'];
+  const sorts = {
+    featured: (a,b) => a.editorial_order-b.editorial_order,
+    name: byName,
+    district: (a,b) => a.district.localeCompare(b.district)||byName(a,b),
+    grade: (a,b) => (a.difficulty_rating||6)-(b.difficulty_rating||6)||byName(a,b),
+    recommendation: (a,b) => recommendation.indexOf(a.recommendation)-recommendation.indexOf(b.recommendation)||a.editorial_order-b.editorial_order,
+    history: (a,b) => b.chapter_count-a.chapter_count||a.editorial_order-b.editorial_order
   };
-  const formValues = form => ({q:form.elements.q.value,district:form.elements.district.value,region:form.elements.region.value,type:form.elements.type.value,difficulty:form.elements.difficulty.value,sort:form.elements.sort.value,recommendation:form.elements.recommendation?.value||'',saved:form.querySelector('#saved-only').checked});
+  const collections = {
+    unesco: f=>f.unesco,
+    travel: f=>Boolean(f.duration && f.difficulty),
+    mapped: f=>f.latitude!=null,
+    history: f=>f.chapter_count>0
+  };
+  const featureMatch = {
+    gate: /gate|darwa|darva|दरवाजा/i, bastion: /bastion|buruj/i, temple: /temple|shrine|mandir/i,
+    water: /water|tank|reservoir|cistern|lake|pond|well/i
+  };
+  const query = values => {
+    const terms=normalize(values.q).trim().split(/\s+/).filter(Boolean);
+    const saved=new Set(readSaved());
+    return forts.filter(f=>{
+      const hay=normalize([f.name,f.marathi_name,...f.aliases,f.district,f.region,f.type,f.nearest_city,...f.architecture].join(' '));
+      return terms.every(t=>hay.includes(t)) &&
+        (!values.city || f.nearest_city===values.city) && ['district','region','type','recommendation'].every(k=>!values[k]||f[k]===values[k]) &&
+        (!values.difficulty || (values.difficulty==='unknown' ? !f.difficulty : normalize(f.difficulty)===normalize(values.difficulty))) &&
+        (!collections[values.collection] || collections[values.collection](f)) &&
+        (!featureMatch[values.feature] || featureMatch[values.feature].test(f.architecture.join(' '))) &&
+        (!values.saved || saved.has(f.slug));
+    }).sort(sorts[values.sort]||sorts.featured);
+  };
+  const formValues = form => ({...Object.fromEntries(keys.map(k=>[k,form.elements[k]?.value||''])),saved:form.querySelector('#saved-only').checked});
   const initializeFilters = (form,fixedDistrict='') => {
     const params=new URLSearchParams(location.search);
-    for (const key of ['q','district','region','type','difficulty','sort','recommendation']) if (form.elements[key]) form.elements[key].value=params.get(key) || (key==='sort'?'name':'');
+    for (const key of keys) if (form.elements[key]) form.elements[key].value=params.get(key) || (key==='sort'?'featured':'');
     if (fixedDistrict) {form.elements.district.value=fixedDistrict;form.elements.district.disabled=true;}
     form.querySelector('#saved-only').checked=params.get('saved')==='1';
   };
   const syncQuery = values => {
     const params=new URLSearchParams(location.search);
-    for(const key of ['q','district','region','type','difficulty','sort','recommendation']) {
-      if(values[key] && !(key==='sort'&&values[key]==='name')) params.set(key,values[key]); else params.delete(key);
+    for(const key of keys) {
+      if(values[key] && !(key==='sort'&&values[key]==='featured')) params.set(key,values[key]); else params.delete(key);
     }
     if(values.saved)params.set('saved','1');else params.delete('saved');
     const next=location.pathname+(params.size?'?'+params.toString():'')+location.hash;
@@ -32,19 +58,13 @@ window.SW = (() => {
   };
   return {root,forts,url,escape,normalize,readSaved,query,formValues,initializeFilters,syncQuery};
 })();
-document.querySelectorAll('[data-save]').forEach(button=>{
-  const refresh=()=>{const saved=SW.readSaved().includes(button.dataset.save);button.setAttribute('aria-pressed',String(saved));button.textContent=saved?'♥ Saved fort':'♡ Save fort';};
-  refresh();
-  button.addEventListener('click',()=>{
-    const saved=new Set(SW.readSaved());const id=button.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);
-    try {localStorage.setItem('swarajya-saved',JSON.stringify([...saved]));refresh();}
-    catch {button.textContent='Saving unavailable in this browser';}
-  });
-});
 document.querySelector('.share-button')?.addEventListener('click',async()=>{
   const status=document.querySelector('#share-status');
-  try {await navigator.clipboard.writeText(location.href);status.textContent='Fort link copied.';}
-  catch {status.textContent='Copy this address: '+location.href;}
+  const link=document.querySelector('link[rel=canonical]')?.href||location.href;
+  try {
+    if(navigator.share) await navigator.share({title:document.title,url:link});
+    else {await navigator.clipboard.writeText(link);status.textContent='Fort link copied.';}
+  } catch(error) {if(error.name!=='AbortError')status.textContent='Share this address: '+link;}
 });
 const lightbox=document.querySelector('#lightbox');
 let lightboxTrigger=null;
@@ -61,7 +81,7 @@ lightbox?.addEventListener('close',()=>{lightboxTrigger?.focus();if(document.ful
 lightbox?.addEventListener('keydown',event=>{if(event.key==='ArrowRight'){event.preventDefault();showPhoto(photoIndex+1);}if(event.key==='ArrowLeft'){event.preventDefault();showPhoto(photoIndex-1);}});
 let touchStart=null;lightbox?.addEventListener('touchstart',e=>{touchStart=e.changedTouches[0].clientX;},{passive:true});lightbox?.addEventListener('touchend',e=>{if(touchStart!==null&&Math.abs(e.changedTouches[0].clientX-touchStart)>55)showPhoto(photoIndex+(e.changedTouches[0].clientX<touchStart?1:-1));touchStart=null;},{passive:true});
 // A local, labelled illustration replaces an unavailable image, never an unrelated fort photograph.
-document.querySelectorAll('img:not(.hero-art)').forEach(img=>img.addEventListener('error',()=>{
+document.querySelectorAll('img:not(.hero-art):not(.brand img):not(.footer-brand img)').forEach(img=>img.addEventListener('error',()=>{
   if(img.dataset.fallback)return;img.dataset.fallback='true';img.removeAttribute('srcset');img.src=SW.url('assets/images/illustrations/sahyadri-600.webp');img.alt='Generic Sahyadri illustration; original photograph unavailable';
   const label=img.closest('.card-image,.fort-hero-photo')?.querySelector('.photo-label');if(label)label.textContent='Illustration · photo unavailable';
 },{once:true}));

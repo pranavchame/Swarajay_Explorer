@@ -1,7 +1,7 @@
 {
-  "pages": 270,
-  "fort_pages": 234,
+  "pages": 329,
+  "fort_pages": 284,
+  "image_entries": 1538,
   "production_url": "https://swarajayexplorer.pages.dev/",
-  "canonical_and_sitemap_ready": true,
-  "note": "Google ignores meta keywords. Titles, descriptions and useful visible content help describe pages; rankings are not guaranteed."
+  "canonical_and_sitemap_ready": true
 }
