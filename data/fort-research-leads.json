@@ -3,11 +3,6 @@
   "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/",
   "entries": [
     {
-      "name": "Akrani Mahal",
-      "district": "Nandurbar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Dhadgaon",
       "district": "Nandurbar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
@@ -78,23 +73,8 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Mazagaon Fort",
-      "district": "Mumbai City",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Kala Killa",
       "district": "Mumbai City",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Erangal",
-      "district": "Mumbai City",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Firang Kot",
-      "district": "Thane",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
@@ -104,11 +84,6 @@
     },
     {
       "name": "Gumtara",
-      "district": "Thane",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kambe Kot",
       "district": "Thane",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -148,22 +123,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Juna Panhala",
-      "district": "Sangli",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Malanagaon",
-      "district": "Sangli",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Miraj Fort",
-      "district": "Sangli",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Ramdurg",
       "district": "Sangli",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -179,11 +139,6 @@
     },
     {
       "name": "Umrani",
-      "district": "Sangli",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Vilasgad",
       "district": "Sangli",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -223,22 +178,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Mastgad",
-      "district": "Jalna",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Rohilgad",
-      "district": "Jalna",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Alkuti",
-      "district": "Ahilyanagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Bhairavgad (Shirpunje)",
       "district": "Ahilyanagar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -255,11 +195,6 @@
     {
       "name": "Shrigonda",
       "district": "Ahilyanagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Bhamer Fort",
-      "district": "Dhule",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
@@ -298,22 +233,12 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Sindkheda",
-      "district": "Dhule",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Bahula",
       "district": "Nashik",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
       "name": "Dindori",
-      "district": "Nashik",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Durg Bhandar",
       "district": "Nashik",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -358,21 +283,6 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Karmala Fort",
-      "district": "Solapur",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Madha Kot",
-      "district": "Solapur",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Mohol Kot",
-      "district": "Solapur",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Sangola",
       "district": "Solapur",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
@@ -388,31 +298,6 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Dushalgad",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kasardurg",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Machaldurg",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Navtedurg",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Padmanabhdurg",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Rajapur",
       "district": "Ratnagiri",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
@@ -423,32 +308,12 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Vijaygad",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Yashwantgad (Nate)",
-      "district": "Ratnagiri",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Chopda",
       "district": "Jalgaon",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
       "name": "Gandhali",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kanhergad (Jalgaon)",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Khandragad",
       "district": "Jalgaon",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -468,22 +333,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Rajdeher (Jalgaon)",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Rasalpur Sarai",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Tondapur",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Trivenigad",
       "district": "Jalgaon",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -493,52 +343,12 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Vichkhed",
-      "district": "Jalgaon",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Yawal",
       "district": "Jalgaon",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Agar Kot",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Bhivgad (Karjat)",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Daulatgad",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Hirakot",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Karade Kot",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Madgad",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Mirgad",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Pachad Kot",
       "district": "Raigad",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -549,31 +359,6 @@
     },
     {
       "name": "Ramdarne",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Samrajgad",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sankshi",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sarjekot (Alibag)",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sondai",
-      "district": "Raigad",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Songiri (Roha)",
       "district": "Raigad",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -643,37 +428,12 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Ajanta Kot",
-      "district": "Chhatrapati Sambhajinagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Ajanta Sarai",
       "district": "Chhatrapati Sambhajinagar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Fardapur",
-      "district": "Chhatrapati Sambhajinagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Lahugad",
-      "district": "Chhatrapati Sambhajinagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Lonza",
-      "district": "Chhatrapati Sambhajinagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Pedka",
-      "district": "Chhatrapati Sambhajinagar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sutonda",
       "district": "Chhatrapati Sambhajinagar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -684,16 +444,6 @@
     },
     {
       "name": "Jafrabad",
-      "district": "Akola",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Teliyagad",
-      "district": "Akola",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Wari Bhairavgad",
       "district": "Akola",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -713,17 +463,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Chas Gadhi",
-      "district": "Pune",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Dhakoba",
-      "district": "Pune",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Dhawalgad",
       "district": "Pune",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -813,31 +553,6 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Agashi Kot",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Bhavangad",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Dahanu Fort",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Danda Fort",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Dahisar Kot",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Dativare",
       "district": "Palghar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
@@ -858,27 +573,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Kelve Pankot",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Kelve Mahim",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Khatale Kot",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kital Kot",
-      "district": "Palghar",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kore Kot",
       "district": "Palghar",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -893,17 +588,7 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Dongaraigad",
-      "district": "Satara",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Koparde",
-      "district": "Satara",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Mahimandangad",
       "district": "Satara",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -923,11 +608,6 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Sadashivgad",
-      "district": "Satara",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Salpe",
       "district": "Satara",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
@@ -939,11 +619,6 @@
     },
     {
       "name": "Tadawale",
-      "district": "Satara",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Vasantgad",
       "district": "Satara",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -974,11 +649,6 @@
     },
     {
       "name": "Akeri",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Bhairavgad (Sindhudurg)",
       "district": "Sindhudurg",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -1018,52 +688,12 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Rajkot",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Ramgad",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sadanandgad",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Sarjekot (Malvan)",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Sawantwadi",
       "district": "Sindhudurg",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Siddhagad (Malvan)",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Songad (Sindhudurg)",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Tondavali",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Vetalgad",
-      "district": "Sindhudurg",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Yashwantgad (Redi)",
       "district": "Sindhudurg",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -1079,16 +709,6 @@
     },
     {
       "name": "Deulgaon Raja",
-      "district": "Buldhana",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Gondhanapur",
-      "district": "Buldhana",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Kala Kot",
       "district": "Buldhana",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
@@ -1128,18 +748,8 @@
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {
-      "name": "Sakharkheda",
-      "district": "Buldhana",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
       "name": "Sindkhed Raja",
       "district": "Buldhana",
-      "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
-    },
-    {
-      "name": "Pratapgad (Gondia)",
-      "district": "Gondia",
       "source": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
     },
     {

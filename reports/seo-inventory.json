@@ -18,28 +18,28 @@
     "title": "Maharashtra forts, stories & adventures | Swarajya Explorer",
     "description": "Discover Maharashtra’s forts with sourced histories, genuine photographs, district guides and an interactive fort map.",
     "canonical_url": "https://swarajayexplorer.pages.dev/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "forts.html",
     "title": "Explore all Maharashtra forts | Swarajya Explorer",
-    "description": "Search 284 Maharashtra forts by name, district, region, type and documented trek grade.",
+    "description": "Search 400 Maharashtra fort and fortification records by name, district, region and documented trek grade.",
     "canonical_url": "https://swarajayexplorer.pages.dev/forts",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "maps.html",
     "title": "Interactive Maharashtra fort map | Swarajya Explorer",
-    "description": "Explore Maharashtra forts on a searchable MapTiler outdoor and terrain map with fort details and directions.",
+    "description": "Explore 201 source-referenced monument locations and search all 400 fort and fortification records.",
     "canonical_url": "https://swarajayexplorer.pages.dev/maps",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts.html",
     "title": "Maharashtra forts by district | Swarajya Explorer",
-    "description": "Browse district guides to forts in the Konkan, Sahyadris, Vidarbha, Marathwada and western Maharashtra.",
+    "description": "Browse fort and fortification records across 34 Maharashtra districts.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "about.html",
@@ -2053,191 +2053,191 @@
   {
     "path": "districts/ahilyanagar/index.html",
     "title": "Ahilyanagar forts | Swarajya Explorer",
-    "description": "Explore 13 forts in Ahilyanagar, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 14 fort and fortification records in Ahilyanagar, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/ahilyanagar/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/satara/index.html",
     "title": "Satara forts | Swarajya Explorer",
-    "description": "Explore 21 forts in Satara, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 25 fort and fortification records in Satara, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/satara/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/solapur/index.html",
     "title": "Solapur forts | Swarajya Explorer",
-    "description": "Explore 6 forts in Solapur, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 9 fort and fortification records in Solapur, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/solapur/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/akola/index.html",
     "title": "Akola forts | Swarajya Explorer",
-    "description": "Explore 3 forts in Akola, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 5 fort and fortification records in Akola, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/akola/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/nashik/index.html",
     "title": "Nashik forts | Swarajya Explorer",
-    "description": "Explore 58 forts in Nashik, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 63 fort and fortification records in Nashik, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/nashik/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/chhatrapati-sambhajinagar/index.html",
     "title": "Chhatrapati Sambhajinagar forts | Swarajya Explorer",
-    "description": "Explore 5 forts in Chhatrapati Sambhajinagar, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 13 fort and fortification records in Chhatrapati Sambhajinagar, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/chhatrapati-sambhajinagar/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/palghar/index.html",
     "title": "Palghar forts | Swarajya Explorer",
-    "description": "Explore 14 forts in Palghar, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 25 fort and fortification records in Palghar, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/palghar/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/raigad/index.html",
     "title": "Raigad forts | Swarajya Explorer",
-    "description": "Explore 38 forts in Raigad, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 52 fort and fortification records in Raigad, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/raigad/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/chandrapur/index.html",
     "title": "Chandrapur forts | Swarajya Explorer",
-    "description": "Explore 1 forts in Chandrapur, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 4 fort and fortification records in Chandrapur, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/chandrapur/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/mumbai-suburban/index.html",
     "title": "Mumbai Suburban forts | Swarajya Explorer",
-    "description": "Explore 2 forts in Mumbai Suburban, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 3 fort and fortification records in Mumbai Suburban, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/mumbai-suburban/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/ratnagiri/index.html",
     "title": "Ratnagiri forts | Swarajya Explorer",
-    "description": "Explore 23 forts in Ratnagiri, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 30 fort and fortification records in Ratnagiri, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/ratnagiri/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/thane/index.html",
     "title": "Thane forts | Swarajya Explorer",
-    "description": "Explore 14 forts in Thane, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 18 fort and fortification records in Thane, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/thane/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/sindhudurg/index.html",
     "title": "Sindhudurg forts | Swarajya Explorer",
-    "description": "Explore 14 forts in Sindhudurg, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 23 fort and fortification records in Sindhudurg, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/sindhudurg/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/pune/index.html",
     "title": "Pune forts | Swarajya Explorer",
-    "description": "Explore 27 forts in Pune, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 34 fort and fortification records in Pune, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/pune/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/mumbai-city/index.html",
     "title": "Mumbai City forts | Swarajya Explorer",
-    "description": "Explore 6 forts in Mumbai City, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 8 fort and fortification records in Mumbai City, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/mumbai-city/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/kolhapur/index.html",
     "title": "Kolhapur forts | Swarajya Explorer",
-    "description": "Explore 12 forts in Kolhapur, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 13 fort and fortification records in Kolhapur, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/kolhapur/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/amravati/index.html",
     "title": "Amravati forts | Swarajya Explorer",
-    "description": "Explore 1 forts in Amravati, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 3 fort and fortification records in Amravati, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/amravati/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/nanded/index.html",
     "title": "Nanded forts | Swarajya Explorer",
-    "description": "Explore 3 forts in Nanded, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 3 fort and fortification records in Nanded, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/nanded/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/dhule/index.html",
     "title": "Dhule forts | Swarajya Explorer",
-    "description": "Explore 4 forts in Dhule, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 6 fort and fortification records in Dhule, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/dhule/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/sangli/index.html",
     "title": "Sangli forts | Swarajya Explorer",
-    "description": "Explore 5 forts in Sangli, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 9 fort and fortification records in Sangli, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/sangli/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/dharashiv/index.html",
     "title": "Dharashiv forts | Swarajya Explorer",
-    "description": "Explore 2 forts in Dharashiv, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 2 fort and fortification records in Dharashiv, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/dharashiv/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/jalgaon/index.html",
     "title": "Jalgaon forts | Swarajya Explorer",
-    "description": "Explore 4 forts in Jalgaon, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 11 fort and fortification records in Jalgaon, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/jalgaon/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/nagpur/index.html",
     "title": "Nagpur forts | Swarajya Explorer",
-    "description": "Explore 3 forts in Nagpur, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 7 fort and fortification records in Nagpur, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/nagpur/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/latur/index.html",
     "title": "Latur forts | Swarajya Explorer",
-    "description": "Explore 2 forts in Latur, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 2 fort and fortification records in Latur, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/latur/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/gadchiroli/index.html",
     "title": "Gadchiroli forts | Swarajya Explorer",
-    "description": "Explore 1 forts in Gadchiroli, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 2 fort and fortification records in Gadchiroli, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/gadchiroli/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/beed/index.html",
     "title": "Beed forts | Swarajya Explorer",
-    "description": "Explore 1 forts in Beed, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 2 fort and fortification records in Beed, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/beed/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "districts/bhandara/index.html",
     "title": "Bhandara forts | Swarajya Explorer",
-    "description": "Explore 1 forts in Bhandara, Maharashtra, with history, photographs and map locations.",
+    "description": "Explore 2 fort and fortification records in Bhandara, Maharashtra, with available sources, photographs and map locations.",
     "canonical_url": "https://swarajayexplorer.pages.dev/districts/bhandara/",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
   },
   {
     "path": "field-journal.html",
@@ -2298,8 +2298,869 @@
   {
     "path": "sitemap.html",
     "title": "Fort index by district & site directory | Swarajya Explorer",
-    "description": "Browse Maharashtra’s fort records alphabetically within each district. Open the map, history timeline, photo journal and collections from one index.",
+    "description": "Browse the complete site directory of 400 fort and fortification records by district.",
     "canonical_url": "https://swarajayexplorer.pages.dev/sitemap",
-    "last_modified": "2026-12-01"
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhairavgad-shirpunje/index.html",
+    "title": "Bhairavgad (Shirpunje), Ahilyanagar | Swarajya Explorer",
+    "description": "Bhairavgad (Shirpunje) in Ahilyanagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhairavgad-shirpunje/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/achalpur-fort/index.html",
+    "title": "Achalpur Fort, Amravati | Swarajya Explorer",
+    "description": "Achalpur Fort in Amravati. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/achalpur-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dharur-fort/index.html",
+    "title": "Dharur Fort, Beed | Swarajya Explorer",
+    "description": "Dharur Fort in Beed. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dharur-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pauni-fort/index.html",
+    "title": "Pauni Fort, Bhandara | Swarajya Explorer",
+    "description": "Pauni Fort in Bhandara. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pauni-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mailagad/index.html",
+    "title": "Mailagad, Buldhana | Swarajya Explorer",
+    "description": "Mailagad in Buldhana. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mailagad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/chandrapur-fort/index.html",
+    "title": "Chandrapur Fort, Chandrapur | Swarajya Explorer",
+    "description": "Chandrapur Fort in Chandrapur. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/chandrapur-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/manikgad-chandrapur/index.html",
+    "title": "Manikgad (Chandrapur), Chandrapur | Swarajya Explorer",
+    "description": "Manikgad (Chandrapur) in Chandrapur. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/manikgad-chandrapur/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhandak-fort/index.html",
+    "title": "Bhandak Fort, Chandrapur | Swarajya Explorer",
+    "description": "Bhandak Fort in Chandrapur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhandak-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/baitulwadi-fort/index.html",
+    "title": "Baitulwadi Fort, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Baitulwadi Fort in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/baitulwadi-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/taltam-fort/index.html",
+    "title": "Taltam Fort, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Taltam Fort in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/taltam-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhamer-fort/index.html",
+    "title": "Bhamer Fort, Dhule | Swarajya Explorer",
+    "description": "Bhamer Fort in Dhule. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhamer-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/tipagad/index.html",
+    "title": "Tipagad, Gadchiroli | Swarajya Explorer",
+    "description": "Tipagad in Gadchiroli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/tipagad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pratapgad-gondia/index.html",
+    "title": "Pratapgad (Gondia), Gondia | Swarajya Explorer",
+    "description": "Pratapgad (Gondia) in Gondia. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pratapgad-gondia/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/padlela-fort/index.html",
+    "title": "Padlela Fort, Hingoli | Swarajya Explorer",
+    "description": "Padlela Fort in Hingoli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/padlela-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/yawal-fort/index.html",
+    "title": "Yawal Fort, Jalgaon | Swarajya Explorer",
+    "description": "Yawal Fort in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/yawal-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/rohilgad/index.html",
+    "title": "Rohilgad, Jalna | Swarajya Explorer",
+    "description": "Rohilgad in Jalna. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/rohilgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pavangad/index.html",
+    "title": "Pavangad, Kolhapur | Swarajya Explorer",
+    "description": "Pavangad in Kolhapur. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pavangad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bombay-castle/index.html",
+    "title": "Bombay Castle, Mumbai City | Swarajya Explorer",
+    "description": "Bombay Castle in Mumbai City. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bombay-castle/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mazagaon-fort/index.html",
+    "title": "Mazagaon Fort, Mumbai City | Swarajya Explorer",
+    "description": "Mazagaon Fort in Mumbai City. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mazagaon-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/ramtek-fort/index.html",
+    "title": "Ramtek Fort, Nagpur | Swarajya Explorer",
+    "description": "Ramtek Fort in Nagpur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/ramtek-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dongartal-fort/index.html",
+    "title": "Dongartal Fort, Nagpur | Swarajya Explorer",
+    "description": "Dongartal Fort in Nagpur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dongartal-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/umred-fort/index.html",
+    "title": "Umred Fort, Nagpur | Swarajya Explorer",
+    "description": "Umred Fort in Nagpur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/umred-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bahula-fort/index.html",
+    "title": "Bahula Fort, Nashik | Swarajya Explorer",
+    "description": "Bahula Fort in Nashik. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bahula-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/koldher-fort/index.html",
+    "title": "Koldher Fort, Nashik | Swarajya Explorer",
+    "description": "Koldher Fort in Nashik. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/koldher-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/ravlya-fort/index.html",
+    "title": "Ravlya Fort, Nashik | Swarajya Explorer",
+    "description": "Ravlya Fort in Nashik. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/ravlya-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/durg-bhandar/index.html",
+    "title": "Durg Bhandar, Nashik | Swarajya Explorer",
+    "description": "Durg Bhandar in Nashik. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/durg-bhandar/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vaghera-fort/index.html",
+    "title": "Vaghera Fort, Nashik | Swarajya Explorer",
+    "description": "Vaghera Fort in Nashik. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vaghera-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dativare-fort/index.html",
+    "title": "Dativare Fort, Palghar | Swarajya Explorer",
+    "description": "Dativare Fort in Palghar. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dativare-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhavangad/index.html",
+    "title": "Bhavangad, Palghar | Swarajya Explorer",
+    "description": "Bhavangad in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhavangad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/danda-fort/index.html",
+    "title": "Danda Fort, Palghar | Swarajya Explorer",
+    "description": "Danda Fort in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/danda-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kelve-pankot/index.html",
+    "title": "Kelve Pankot, Palghar | Swarajya Explorer",
+    "description": "Kelve Pankot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kelve-pankot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/tarapur-fort/index.html",
+    "title": "Tarapur Fort, Palghar | Swarajya Explorer",
+    "description": "Tarapur Fort in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/tarapur-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pathri-fort/index.html",
+    "title": "Pathri Fort, Parbhani | Swarajya Explorer",
+    "description": "Pathri Fort in Parbhani. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pathri-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/manaranjan-fort/index.html",
+    "title": "Manaranjan Fort, Pune | Swarajya Explorer",
+    "description": "Manaranjan Fort in Pune. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/manaranjan-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vajragad-rudramal/index.html",
+    "title": "Vajragad (Rudramal), Pune | Swarajya Explorer",
+    "description": "Vajragad (Rudramal) in Pune. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vajragad-rudramal/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dhawalgad/index.html",
+    "title": "Dhawalgad, Pune | Swarajya Explorer",
+    "description": "Dhawalgad in Pune. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dhawalgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/jadhavgadh/index.html",
+    "title": "Jadhavgadh, Pune | Swarajya Explorer",
+    "description": "Jadhavgadh in Pune. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/jadhavgadh/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/hirakot/index.html",
+    "title": "Hirakot, Raigad | Swarajya Explorer",
+    "description": "Hirakot in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/hirakot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sondai/index.html",
+    "title": "Sondai, Raigad | Swarajya Explorer",
+    "description": "Sondai in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sondai/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sankshi/index.html",
+    "title": "Sankshi, Raigad | Swarajya Explorer",
+    "description": "Sankshi in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sankshi/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sarjekot-alibag/index.html",
+    "title": "Sarjekot (Alibag), Raigad | Swarajya Explorer",
+    "description": "Sarjekot (Alibag) in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sarjekot-alibag/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kadasari-fort/index.html",
+    "title": "Kadasari Fort, Raigad | Swarajya Explorer",
+    "description": "Kadasari Fort in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kadasari-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/polai-fort/index.html",
+    "title": "Polai Fort, Raigad | Swarajya Explorer",
+    "description": "Polai Fort in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/polai-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/songiri-roha/index.html",
+    "title": "Songiri (Roha), Raigad | Swarajya Explorer",
+    "description": "Songiri (Roha) in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/songiri-roha/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/yashwantgad-nate/index.html",
+    "title": "Yashwantgad (Nate), Ratnagiri | Swarajya Explorer",
+    "description": "Yashwantgad (Nate) in Ratnagiri. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/yashwantgad-nate/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vijaygad/index.html",
+    "title": "Vijaygad, Ratnagiri | Swarajya Explorer",
+    "description": "Vijaygad in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vijaygad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/ramdurg/index.html",
+    "title": "Ramdurg, Sangli | Swarajya Explorer",
+    "description": "Ramdurg in Sangli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/ramdurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vilasgad/index.html",
+    "title": "Vilasgad, Sangli | Swarajya Explorer",
+    "description": "Vilasgad in Sangli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vilasgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sadashivgad/index.html",
+    "title": "Sadashivgad, Satara | Swarajya Explorer",
+    "description": "Sadashivgad in Satara. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sadashivgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vasantgad/index.html",
+    "title": "Vasantgad, Satara | Swarajya Explorer",
+    "description": "Vasantgad in Satara. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vasantgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/yashwantgad-redi/index.html",
+    "title": "Yashwantgad (Redi), Sindhudurg | Swarajya Explorer",
+    "description": "Yashwantgad (Redi) in Sindhudurg. Source overview; photo research pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/yashwantgad-redi/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/ramgad/index.html",
+    "title": "Ramgad, Sindhudurg | Swarajya Explorer",
+    "description": "Ramgad in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/ramgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/rajkot/index.html",
+    "title": "Rajkot, Sindhudurg | Swarajya Explorer",
+    "description": "Rajkot in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/rajkot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sarjekot-malvan/index.html",
+    "title": "Sarjekot (Malvan), Sindhudurg | Swarajya Explorer",
+    "description": "Sarjekot (Malvan) in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sarjekot-malvan/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/siddhagad-malvan/index.html",
+    "title": "Siddhagad (Malvan), Sindhudurg | Swarajya Explorer",
+    "description": "Siddhagad (Malvan) in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/siddhagad-malvan/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vetalgad/index.html",
+    "title": "Vetalgad, Sindhudurg | Swarajya Explorer",
+    "description": "Vetalgad in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vetalgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/karmala-fort/index.html",
+    "title": "Karmala Fort, Solapur | Swarajya Explorer",
+    "description": "Karmala Fort in Solapur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/karmala-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/chanderi/index.html",
+    "title": "Chanderi, Thane | Swarajya Explorer",
+    "description": "Chanderi in Thane. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/chanderi/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/gumtara-fort/index.html",
+    "title": "Gumtara Fort, Thane | Swarajya Explorer",
+    "description": "Gumtara Fort in Thane. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/gumtara-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/paunar-fort/index.html",
+    "title": "Paunar Fort, Wardha | Swarajya Explorer",
+    "description": "Paunar Fort in Wardha. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/paunar-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/amner-fort/index.html",
+    "title": "Amner Fort, Amravati | Swarajya Explorer",
+    "description": "Amner Fort in Amravati. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/amner-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/teliyagad/index.html",
+    "title": "Teliyagad, Akola | Swarajya Explorer",
+    "description": "Teliyagad in Akola. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/teliyagad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/wari-bhairavgad/index.html",
+    "title": "Wari Bhairavgad, Akola | Swarajya Explorer",
+    "description": "Wari Bhairavgad in Akola. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/wari-bhairavgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sakharkheda/index.html",
+    "title": "Sakharkheda, Buldhana | Swarajya Explorer",
+    "description": "Sakharkheda in Buldhana. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sakharkheda/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kala-kot/index.html",
+    "title": "Kala Kot, Buldhana | Swarajya Explorer",
+    "description": "Kala Kot in Buldhana. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kala-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/gondhanapur/index.html",
+    "title": "Gondhanapur, Buldhana | Swarajya Explorer",
+    "description": "Gondhanapur in Buldhana. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/gondhanapur/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/ajanta-kot/index.html",
+    "title": "Ajanta Kot, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Ajanta Kot in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/ajanta-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/fardapur/index.html",
+    "title": "Fardapur, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Fardapur in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/fardapur/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/lahugad/index.html",
+    "title": "Lahugad, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Lahugad in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/lahugad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/lonza/index.html",
+    "title": "Lonza, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Lonza in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/lonza/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pedka-fort/index.html",
+    "title": "Pedka Fort, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Pedka Fort in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pedka-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sutonda/index.html",
+    "title": "Sutonda, Chhatrapati Sambhajinagar | Swarajya Explorer",
+    "description": "Sutonda in Chhatrapati Sambhajinagar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sutonda/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sindkheda/index.html",
+    "title": "Sindkheda, Dhule | Swarajya Explorer",
+    "description": "Sindkheda in Dhule. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sindkheda/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kanhergad-jalgaon/index.html",
+    "title": "Kanhergad (Jalgaon), Jalgaon | Swarajya Explorer",
+    "description": "Kanhergad (Jalgaon) in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kanhergad-jalgaon/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/khandragad/index.html",
+    "title": "Khandragad, Jalgaon | Swarajya Explorer",
+    "description": "Khandragad in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/khandragad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/rajdeher-jalgaon/index.html",
+    "title": "Rajdeher (Jalgaon), Jalgaon | Swarajya Explorer",
+    "description": "Rajdeher (Jalgaon) in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/rajdeher-jalgaon/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/trivenigad/index.html",
+    "title": "Trivenigad, Jalgaon | Swarajya Explorer",
+    "description": "Trivenigad in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/trivenigad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/tondapur/index.html",
+    "title": "Tondapur, Jalgaon | Swarajya Explorer",
+    "description": "Tondapur in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/tondapur/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/vichkhed/index.html",
+    "title": "Vichkhed, Jalgaon | Swarajya Explorer",
+    "description": "Vichkhed in Jalgaon. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/vichkhed/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mastgad/index.html",
+    "title": "Mastgad, Jalna | Swarajya Explorer",
+    "description": "Mastgad in Jalna. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mastgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/erangal/index.html",
+    "title": "Erangal, Mumbai Suburban | Swarajya Explorer",
+    "description": "Erangal in Mumbai Suburban. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/erangal/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/adam-fort/index.html",
+    "title": "Adam Fort, Nagpur | Swarajya Explorer",
+    "description": "Adam Fort in Nagpur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/adam-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/akrani-mahal/index.html",
+    "title": "Akrani Mahal, Nandurbar | Swarajya Explorer",
+    "description": "Akrani Mahal in Nandurbar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/akrani-mahal/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/nandurbar-fort/index.html",
+    "title": "Nandurbar Fort, Nandurbar | Swarajya Explorer",
+    "description": "Nandurbar Fort in Nandurbar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/nandurbar-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dahanu-fort/index.html",
+    "title": "Dahanu Fort, Palghar | Swarajya Explorer",
+    "description": "Dahanu Fort in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dahanu-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/agashi-kot/index.html",
+    "title": "Agashi Kot, Palghar | Swarajya Explorer",
+    "description": "Agashi Kot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/agashi-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dahisar-kot/index.html",
+    "title": "Dahisar Kot, Palghar | Swarajya Explorer",
+    "description": "Dahisar Kot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dahisar-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/khatale-kot/index.html",
+    "title": "Khatale Kot, Palghar | Swarajya Explorer",
+    "description": "Khatale Kot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/khatale-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kital-kot/index.html",
+    "title": "Kital Kot, Palghar | Swarajya Explorer",
+    "description": "Kital Kot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kital-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kore-kot/index.html",
+    "title": "Kore Kot, Palghar | Swarajya Explorer",
+    "description": "Kore Kot in Palghar. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kore-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/chas-gadhi/index.html",
+    "title": "Chas Gadhi, Pune | Swarajya Explorer",
+    "description": "Chas Gadhi in Pune. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/chas-gadhi/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/wafgaon-fort/index.html",
+    "title": "Wafgaon Fort, Pune | Swarajya Explorer",
+    "description": "Wafgaon Fort in Pune. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/wafgaon-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/daulatmangal-fort/index.html",
+    "title": "Daulatmangal Fort, Pune | Swarajya Explorer",
+    "description": "Daulatmangal Fort in Pune. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/daulatmangal-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhivgad-karjat/index.html",
+    "title": "Bhivgad (Karjat), Raigad | Swarajya Explorer",
+    "description": "Bhivgad (Karjat) in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhivgad-karjat/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/daulatgad/index.html",
+    "title": "Daulatgad, Raigad | Swarajya Explorer",
+    "description": "Daulatgad in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/daulatgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/samrajgad/index.html",
+    "title": "Samrajgad, Raigad | Swarajya Explorer",
+    "description": "Samrajgad in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/samrajgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/madgad/index.html",
+    "title": "Madgad, Raigad | Swarajya Explorer",
+    "description": "Madgad in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/madgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mirgad/index.html",
+    "title": "Mirgad, Raigad | Swarajya Explorer",
+    "description": "Mirgad in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mirgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/agar-kot/index.html",
+    "title": "Agar Kot, Raigad | Swarajya Explorer",
+    "description": "Agar Kot in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/agar-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/pachad-kot/index.html",
+    "title": "Pachad Kot, Raigad | Swarajya Explorer",
+    "description": "Pachad Kot in Raigad. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/pachad-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dushalgad/index.html",
+    "title": "Dushalgad, Ratnagiri | Swarajya Explorer",
+    "description": "Dushalgad in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dushalgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kasardurg/index.html",
+    "title": "Kasardurg, Ratnagiri | Swarajya Explorer",
+    "description": "Kasardurg in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kasardurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/machaldurg/index.html",
+    "title": "Machaldurg, Ratnagiri | Swarajya Explorer",
+    "description": "Machaldurg in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/machaldurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/navtedurg/index.html",
+    "title": "Navtedurg, Ratnagiri | Swarajya Explorer",
+    "description": "Navtedurg in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/navtedurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/padmanabhdurg/index.html",
+    "title": "Padmanabhdurg, Ratnagiri | Swarajya Explorer",
+    "description": "Padmanabhdurg in Ratnagiri. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/padmanabhdurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/miraj-fort/index.html",
+    "title": "Miraj Fort, Sangli | Swarajya Explorer",
+    "description": "Miraj Fort in Sangli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/miraj-fort/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/juna-panhala/index.html",
+    "title": "Juna Panhala, Sangli | Swarajya Explorer",
+    "description": "Juna Panhala in Sangli. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/juna-panhala/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/dongaraigad/index.html",
+    "title": "Dongaraigad, Satara | Swarajya Explorer",
+    "description": "Dongaraigad in Satara. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/dongaraigad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mahimandangad/index.html",
+    "title": "Mahimandangad, Satara | Swarajya Explorer",
+    "description": "Mahimandangad in Satara. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mahimandangad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/sadanandgad/index.html",
+    "title": "Sadanandgad, Sindhudurg | Swarajya Explorer",
+    "description": "Sadanandgad in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/sadanandgad/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/bhairavgad-sindhudurg/index.html",
+    "title": "Bhairavgad (Sindhudurg), Sindhudurg | Swarajya Explorer",
+    "description": "Bhairavgad (Sindhudurg) in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/bhairavgad-sindhudurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/songad-sindhudurg/index.html",
+    "title": "Songad (Sindhudurg), Sindhudurg | Swarajya Explorer",
+    "description": "Songad (Sindhudurg) in Sindhudurg. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/songad-sindhudurg/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/mohol-kot/index.html",
+    "title": "Mohol Kot, Solapur | Swarajya Explorer",
+    "description": "Mohol Kot in Solapur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/mohol-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/madha-kot/index.html",
+    "title": "Madha Kot, Solapur | Swarajya Explorer",
+    "description": "Madha Kot in Solapur. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/madha-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/firang-kot/index.html",
+    "title": "Firang Kot, Thane | Swarajya Explorer",
+    "description": "Firang Kot in Thane. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/firang-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "forts/kambe-kot/index.html",
+    "title": "Kambe Kot, Thane | Swarajya Explorer",
+    "description": "Kambe Kot in Thane. Inventory record; identity, history and photography pending.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/forts/kambe-kot/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/buldhana/index.html",
+    "title": "Buldhana forts | Swarajya Explorer",
+    "description": "Explore 4 fort and fortification records in Buldhana, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/buldhana/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/gondia/index.html",
+    "title": "Gondia forts | Swarajya Explorer",
+    "description": "Explore 1 fort and fortification records in Gondia, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/gondia/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/hingoli/index.html",
+    "title": "Hingoli forts | Swarajya Explorer",
+    "description": "Explore 1 fort and fortification records in Hingoli, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/hingoli/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/jalna/index.html",
+    "title": "Jalna forts | Swarajya Explorer",
+    "description": "Explore 2 fort and fortification records in Jalna, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/jalna/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/nandurbar/index.html",
+    "title": "Nandurbar forts | Swarajya Explorer",
+    "description": "Explore 2 fort and fortification records in Nandurbar, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/nandurbar/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/parbhani/index.html",
+    "title": "Parbhani forts | Swarajya Explorer",
+    "description": "Explore 1 fort and fortification records in Parbhani, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/parbhani/",
+    "last_modified": "2026-12-14"
+  },
+  {
+    "path": "districts/wardha/index.html",
+    "title": "Wardha forts | Swarajya Explorer",
+    "description": "Explore 1 fort and fortification records in Wardha, Maharashtra, with available sources, photographs and map locations.",
+    "canonical_url": "https://swarajayexplorer.pages.dev/districts/wardha/",
+    "last_modified": "2026-12-14"
   }
 ]

@@ -1,7 +1,8 @@
 {
-  "pages": 329,
-  "fort_pages": 284,
+  "pages": 452,
+  "fort_pages": 400,
   "image_entries": 1538,
   "production_url": "https://swarajayexplorer.pages.dev/",
-  "canonical_and_sitemap_ready": true
+  "canonical_and_sitemap_ready": false,
+  "verification_note": "Prebuilt routes, canonical URLs and XML sitemap updated; complete offline build and live production verification outstanding."
 }

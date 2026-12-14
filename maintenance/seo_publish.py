@@ -89,7 +89,8 @@ def metadata(doc, base, path, fort, pics, last_modified, adsense_publisher):
     desc = attrs.get("description", "")
     share = "assets/brand/share.jpg"
     if fort:
-        share = f'assets/share/{fort["slug"]}.jpg'
+        candidate = f'assets/share/{fort["slug"]}.jpg'
+        share = candidate if (Path(__file__).resolve().parents[1] / candidate).is_file() else "assets/brand/share.jpg"
         district = fort["district"]
         name = fort["name"]
         fort_name = name if "fort" in name.lower() else name + " Fort"

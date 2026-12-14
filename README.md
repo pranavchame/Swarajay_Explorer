@@ -1,8 +1,10 @@
 # Swarajya Explorer
 
-Swarajya Explorer is a digital guide to Maharashtra’s forts and Maratha history, created by Pranav Vinod Chame. Explore 284 fort records across 27 districts through source-referenced guides, credited photography, historical timelines and an interactive map.
+Swarajya Explorer is a digital guide to Maharashtra’s forts and Maratha history, created by Pranav Vinod Chame. Explore 400 fort and fortification records across 34 districts through source-referenced guides, credited photography, historical timelines and an interactive map.
 
 [Visit the website](https://swarajayexplorer.pages.dev/) · [Explore the forts](https://swarajayexplorer.pages.dev/forts) · [Open the map](https://swarajayexplorer.pages.dev/maps) · [Browse the site directory](https://swarajayexplorer.pages.dev/sitemap)
+
+The December 14 expansion adds 116 source-listed records to the main database, of which 16 have site-specific source notes. The other 100 require independent identity and historical review. New records have no authenticated local photographs. Existing images remain unchanged. Full build and live deployment have not yet been confirmed.
 
 ## Development
 
