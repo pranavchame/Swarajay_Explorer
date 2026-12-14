@@ -41,7 +41,7 @@ def render(data, gallery, events, original_home_html):
     </div></section>'''
     result = re.sub(r'<section class="cinema-hero".*?</section>', lambda _: hero, original_home_html, count=1, flags=re.S)
     # Keep measurable catalogue totals visible and useful as navigation.
-    result = result.replace("fort stories</p>", "fort records</p>")
+    result = result.replace("fort stories</p>", "fort &amp; fortification records</p>")
     result = result.replace("Six places. <em>Endless discovery.</em>", "The essential <em>forts.</em>")
     result = result.replace("Details that <em>hold history.</em>", "Read the <em>stonework.</em>")
     result = result.replace('href="gallery.html">Photo journal', 'href="field-journal.html">Lohagad photo study')
