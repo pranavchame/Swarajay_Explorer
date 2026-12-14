@@ -1,0 +1,825 @@
+{
+  "total_records": 400,
+  "previous_records": 284,
+  "new_records": 116,
+  "site_specific_notes": 16,
+  "inventory_only": 100,
+  "new_local_photographs": 0,
+  "new_map_pins": 9,
+  "districts": 34,
+  "validation": "Exact name and slug uniqueness checked; independent identity review, photography and full build outstanding.",
+  "entries": [
+    {
+      "name": "Bhairavgad (Shirpunje)",
+      "slug": "bhairavgad-shirpunje",
+      "district": "Ahilyanagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Achalpur Fort",
+      "slug": "achalpur-fort",
+      "district": "Amravati",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Dharur Fort",
+      "slug": "dharur-fort",
+      "district": "Beed",
+      "status": "Source overview",
+      "reference": "https://beed.dcourts.gov.in/about-department/history/"
+    },
+    {
+      "name": "Pauni Fort",
+      "slug": "pauni-fort",
+      "district": "Bhandara",
+      "status": "Source overview",
+      "reference": "https://maharashtratourism.gov.in/fort/pauni/"
+    },
+    {
+      "name": "Mailagad",
+      "slug": "mailagad",
+      "district": "Buldhana",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Chandrapur Fort",
+      "slug": "chandrapur-fort",
+      "district": "Chandrapur",
+      "status": "Source overview",
+      "reference": "https://maharashtratourism.gov.in/districts/chandrapur/"
+    },
+    {
+      "name": "Manikgad (Chandrapur)",
+      "slug": "manikgad-chandrapur",
+      "district": "Chandrapur",
+      "status": "Source overview",
+      "reference": "https://chanda.nic.in/en/places-of-interest/"
+    },
+    {
+      "name": "Bhandak Fort",
+      "slug": "bhandak-fort",
+      "district": "Chandrapur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Baitulwadi Fort",
+      "slug": "baitulwadi-fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Taltam Fort",
+      "slug": "taltam-fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Bhamer Fort",
+      "slug": "bhamer-fort",
+      "district": "Dhule",
+      "status": "Source overview",
+      "reference": "https://dhule.gov.in/en/tourist-place/bhamer-fort/"
+    },
+    {
+      "name": "Tipagad",
+      "slug": "tipagad",
+      "district": "Gadchiroli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Pratapgad (Gondia)",
+      "slug": "pratapgad-gondia",
+      "district": "Gondia",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Padlela Fort",
+      "slug": "padlela-fort",
+      "district": "Hingoli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Yawal Fort",
+      "slug": "yawal-fort",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Rohilgad",
+      "slug": "rohilgad",
+      "district": "Jalna",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Pavangad",
+      "slug": "pavangad",
+      "district": "Kolhapur",
+      "status": "Source overview",
+      "reference": "https://www.kolhapurtourism.org/?avada_portfolio=pavangadh-panhala"
+    },
+    {
+      "name": "Bombay Castle",
+      "slug": "bombay-castle",
+      "district": "Mumbai City",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Mazagaon Fort",
+      "slug": "mazagaon-fort",
+      "district": "Mumbai City",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Ramtek Fort",
+      "slug": "ramtek-fort",
+      "district": "Nagpur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Dongartal Fort",
+      "slug": "dongartal-fort",
+      "district": "Nagpur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Umred Fort",
+      "slug": "umred-fort",
+      "district": "Nagpur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Bahula Fort",
+      "slug": "bahula-fort",
+      "district": "Nashik",
+      "status": "Source overview",
+      "reference": "https://en.wikipedia.org/wiki/Bahula_Fort"
+    },
+    {
+      "name": "Koldher Fort",
+      "slug": "koldher-fort",
+      "district": "Nashik",
+      "status": "Source overview",
+      "reference": "https://forts.in/forts/koldher-fort/"
+    },
+    {
+      "name": "Ravlya Fort",
+      "slug": "ravlya-fort",
+      "district": "Nashik",
+      "status": "Source overview",
+      "reference": "https://en.wikipedia.org/wiki/Ravlya_Fort"
+    },
+    {
+      "name": "Durg Bhandar",
+      "slug": "durg-bhandar",
+      "district": "Nashik",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Vaghera Fort",
+      "slug": "vaghera-fort",
+      "district": "Nashik",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Dativare Fort",
+      "slug": "dativare-fort",
+      "district": "Palghar",
+      "status": "Source overview",
+      "reference": "https://forts.in/forts/dativare-fort/"
+    },
+    {
+      "name": "Bhavangad",
+      "slug": "bhavangad",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Danda Fort",
+      "slug": "danda-fort",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Kelve Pankot",
+      "slug": "kelve-pankot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Tarapur Fort",
+      "slug": "tarapur-fort",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Pathri Fort",
+      "slug": "pathri-fort",
+      "district": "Parbhani",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Manaranjan Fort",
+      "slug": "manaranjan-fort",
+      "district": "Pune",
+      "status": "Source overview",
+      "reference": "https://www.mahashivaji.org/forts"
+    },
+    {
+      "name": "Vajragad (Rudramal)",
+      "slug": "vajragad-rudramal",
+      "district": "Pune",
+      "status": "Source overview",
+      "reference": "https://www.usherheritage.com/pune/vajragad-fort"
+    },
+    {
+      "name": "Dhawalgad",
+      "slug": "dhawalgad",
+      "district": "Pune",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Jadhavgadh",
+      "slug": "jadhavgadh",
+      "district": "Pune",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Hirakot",
+      "slug": "hirakot",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Sondai",
+      "slug": "sondai",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sankshi",
+      "slug": "sankshi",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sarjekot (Alibag)",
+      "slug": "sarjekot-alibag",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Kadasari Fort",
+      "slug": "kadasari-fort",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Polai Fort",
+      "slug": "polai-fort",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Songiri (Roha)",
+      "slug": "songiri-roha",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Yashwantgad (Nate)",
+      "slug": "yashwantgad-nate",
+      "district": "Ratnagiri",
+      "status": "Source overview",
+      "reference": "https://en.wikipedia.org/wiki/Yeshwantgad"
+    },
+    {
+      "name": "Vijaygad",
+      "slug": "vijaygad",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Ramdurg",
+      "slug": "ramdurg",
+      "district": "Sangli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Vilasgad",
+      "slug": "vilasgad",
+      "district": "Sangli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Sadashivgad",
+      "slug": "sadashivgad",
+      "district": "Satara",
+      "status": "Source overview",
+      "reference": "https://www.satara.gov.in/en/tourist-place/karad-taluka/"
+    },
+    {
+      "name": "Vasantgad",
+      "slug": "vasantgad",
+      "district": "Satara",
+      "status": "Source overview",
+      "reference": "https://www.satara.gov.in/en/tourist-place/karad-taluka/"
+    },
+    {
+      "name": "Yashwantgad (Redi)",
+      "slug": "yashwantgad-redi",
+      "district": "Sindhudurg",
+      "status": "Source overview",
+      "reference": "https://www.fortsmaharashtra.com/yashwantgad-fort/"
+    },
+    {
+      "name": "Ramgad",
+      "slug": "ramgad",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Rajkot",
+      "slug": "rajkot",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Sarjekot (Malvan)",
+      "slug": "sarjekot-malvan",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Siddhagad (Malvan)",
+      "slug": "siddhagad-malvan",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Vetalgad",
+      "slug": "vetalgad",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Karmala Fort",
+      "slug": "karmala-fort",
+      "district": "Solapur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Chanderi",
+      "slug": "chanderi",
+      "district": "Thane",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://trekshitiz.com/fort_by_district.php"
+    },
+    {
+      "name": "Gumtara Fort",
+      "slug": "gumtara-fort",
+      "district": "Thane",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Paunar Fort",
+      "slug": "paunar-fort",
+      "district": "Wardha",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://forts.in/states/maharashtra/"
+    },
+    {
+      "name": "Amner Fort",
+      "slug": "amner-fort",
+      "district": "Amravati",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Teliyagad",
+      "slug": "teliyagad",
+      "district": "Akola",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Wari Bhairavgad",
+      "slug": "wari-bhairavgad",
+      "district": "Akola",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sakharkheda",
+      "slug": "sakharkheda",
+      "district": "Buldhana",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kala Kot",
+      "slug": "kala-kot",
+      "district": "Buldhana",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Gondhanapur",
+      "slug": "gondhanapur",
+      "district": "Buldhana",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Ajanta Kot",
+      "slug": "ajanta-kot",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Fardapur",
+      "slug": "fardapur",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Lahugad",
+      "slug": "lahugad",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Lonza",
+      "slug": "lonza",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Pedka Fort",
+      "slug": "pedka-fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sutonda",
+      "slug": "sutonda",
+      "district": "Chhatrapati Sambhajinagar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sindkheda",
+      "slug": "sindkheda",
+      "district": "Dhule",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kanhergad (Jalgaon)",
+      "slug": "kanhergad-jalgaon",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Khandragad",
+      "slug": "khandragad",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Rajdeher (Jalgaon)",
+      "slug": "rajdeher-jalgaon",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Trivenigad",
+      "slug": "trivenigad",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Tondapur",
+      "slug": "tondapur",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Vichkhed",
+      "slug": "vichkhed",
+      "district": "Jalgaon",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Mastgad",
+      "slug": "mastgad",
+      "district": "Jalna",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Erangal",
+      "slug": "erangal",
+      "district": "Mumbai Suburban",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Adam Fort",
+      "slug": "adam-fort",
+      "district": "Nagpur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Akrani Mahal",
+      "slug": "akrani-mahal",
+      "district": "Nandurbar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Nandurbar Fort",
+      "slug": "nandurbar-fort",
+      "district": "Nandurbar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Dahanu Fort",
+      "slug": "dahanu-fort",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Agashi Kot",
+      "slug": "agashi-kot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Dahisar Kot",
+      "slug": "dahisar-kot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Khatale Kot",
+      "slug": "khatale-kot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kital Kot",
+      "slug": "kital-kot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kore Kot",
+      "slug": "kore-kot",
+      "district": "Palghar",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Chas Gadhi",
+      "slug": "chas-gadhi",
+      "district": "Pune",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Wafgaon Fort",
+      "slug": "wafgaon-fort",
+      "district": "Pune",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Daulatmangal Fort",
+      "slug": "daulatmangal-fort",
+      "district": "Pune",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Bhivgad (Karjat)",
+      "slug": "bhivgad-karjat",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Daulatgad",
+      "slug": "daulatgad",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Samrajgad",
+      "slug": "samrajgad",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Madgad",
+      "slug": "madgad",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Mirgad",
+      "slug": "mirgad",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Agar Kot",
+      "slug": "agar-kot",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Pachad Kot",
+      "slug": "pachad-kot",
+      "district": "Raigad",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Dushalgad",
+      "slug": "dushalgad",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kasardurg",
+      "slug": "kasardurg",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Machaldurg",
+      "slug": "machaldurg",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Navtedurg",
+      "slug": "navtedurg",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Padmanabhdurg",
+      "slug": "padmanabhdurg",
+      "district": "Ratnagiri",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Miraj Fort",
+      "slug": "miraj-fort",
+      "district": "Sangli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Juna Panhala",
+      "slug": "juna-panhala",
+      "district": "Sangli",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Dongaraigad",
+      "slug": "dongaraigad",
+      "district": "Satara",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Mahimandangad",
+      "slug": "mahimandangad",
+      "district": "Satara",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Sadanandgad",
+      "slug": "sadanandgad",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Bhairavgad (Sindhudurg)",
+      "slug": "bhairavgad-sindhudurg",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Songad (Sindhudurg)",
+      "slug": "songad-sindhudurg",
+      "district": "Sindhudurg",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Mohol Kot",
+      "slug": "mohol-kot",
+      "district": "Solapur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Madha Kot",
+      "slug": "madha-kot",
+      "district": "Solapur",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Firang Kot",
+      "slug": "firang-kot",
+      "district": "Thane",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    },
+    {
+      "name": "Kambe Kot",
+      "slug": "kambe-kot",
+      "district": "Thane",
+      "status": "Inventory listing; identity and historical review pending",
+      "reference": "https://www.discovermh.com/forts-in-maharashtra-district-wise/"
+    }
+  ]
+}
