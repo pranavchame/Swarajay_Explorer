@@ -15,6 +15,12 @@
 /sitemap.xml
   Content-Type: application/xml; charset=UTF-8
   Cache-Control: public, max-age=900
+/sitemap-forts.xml
+  Content-Type: application/xml; charset=UTF-8
+  Cache-Control: public, max-age=900
+/sitemap-test.txt
+  Content-Type: text/plain; charset=UTF-8
+  Cache-Control: public, max-age=900
 /robots.txt
   Content-Type: text/plain; charset=UTF-8
   Cache-Control: public, max-age=900

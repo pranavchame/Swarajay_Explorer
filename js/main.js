@@ -14,13 +14,17 @@ window.SW = (() => {
     name: byName,
     district: (a,b) => a.district.localeCompare(b.district)||byName(a,b),
     grade: (a,b) => (a.difficulty_rating||6)-(b.difficulty_rating||6)||byName(a,b),
-    recommendation: (a,b) => recommendation.indexOf(a.recommendation)-recommendation.indexOf(b.recommendation)||a.editorial_order-b.editorial_order,
+    recommendation: (a,b) => (recommendation.includes(a.recommendation)?recommendation.indexOf(a.recommendation):99)-(recommendation.includes(b.recommendation)?recommendation.indexOf(b.recommendation):99)||a.editorial_order-b.editorial_order,
     history: (a,b) => b.chapter_count-a.chapter_count||a.editorial_order-b.editorial_order
   };
   const collections = {
     unesco: f=>f.unesco,
     travel: f=>Boolean(f.duration && f.difficulty),
     mapped: f=>f.latitude!=null,
+    unmapped: f=>f.latitude==null,
+    photos2: f=>(f.photo_count||0)>=2,
+    photos9: f=>(f.photo_count||0)>=9,
+    photos_pending: f=>(f.photo_count||0)<2,
     history: f=>f.chapter_count>0
   };
   const featureMatch = {

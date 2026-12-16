@@ -34,3 +34,9 @@ The repository root is the static output for the existing Cloudflare Pages proje
 ## Research and credits
 
 Fort pages link to their sources and indicate research gaps. Per-photo credits live in `data/gallery-attribution.json` and `data/image-attribution.json`. See the [asset credits](reports/Original-asset-credits.md) for third-party licences and the [coverage inventory](reports/Catalogue-coverage.csv) for individual records.
+
+## Photo and map evidence import
+
+The Fort Evidence workflow searches Wikipedia's monument articles and their linked Wikimedia Commons collections for reusable photos. It adds only metadata-matched files with an explicit supported Creative Commons license, credits, source links and locally resized assets; unclear matches remain unfilled. Coordinates require a district match, monument article and non-duplicate coordinates. This is not a substitute for visual and historical review. The build must pass before the workflow can publish its results. See `reports/commons-import.json` after an import and `reports/photo-and-map-coverage.json` for the initial audit.
+
+Search Console: submit `https://swarajayexplorer.pages.dev/sitemap.xml`. The lighter fort-only sitemap is `sitemap-forts.xml`; use it if the main XML is rejected. Google does not guarantee indexing or ranking. Preserve the Google ownership verification file.

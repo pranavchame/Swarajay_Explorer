@@ -20,7 +20,7 @@ def prepare(forts,events):
         if f['difficulty']=='Easy': f['difficulty_rating']=2
         if f['district']=='Bhandara': f['region']='Vidarbha'
 def compact(f):
-    columns='slug name aliases marathi_name district region type latitude longitude difficulty difficulty_rating duration recommendation nearest_city thumbnail image image_kind url directions_url editorial_order unesco chapter_count architecture significance'.split()
+    columns='slug name aliases marathi_name district region type latitude longitude difficulty difficulty_rating duration recommendation nearest_city thumbnail image image_kind url directions_url editorial_order unesco chapter_count architecture significance photo_count'.split()
     return {key:f.get(key) for key in columns}
 def classify(ref):
     host=urlsplit(ref['url']).hostname or ''
@@ -33,7 +33,7 @@ def classify(ref):
 def controls(html):
     html=html.replace('<option value="name">Name A–Z</option>', '<option value="featured">Famous forts first · editorial</option><option value="name">Name A–Z</option><option value="grade">Trek difficulty</option><option value="recommendation">Visit recommendation</option><option value="history">Historical timeline coverage</option>')
     html=html.replace('<option>Easy</option>', '<option>Very easy</option><option>Easy</option>')
-    extra='<label>Discovery filter<select name="collection"><option value="">All records</option><option value="unesco">UNESCO components</option><option value="mapped">Sourced monument coordinates</option><option value="travel">Documented grade and duration</option><option value="history">Linked history chapters</option></select></label><label>Architecture<select name="feature"><option value="">All features</option><option value="gate">Gates</option><option value="bastion">Bastions</option><option value="temple">Temples</option><option value="water">Water systems</option></select></label>'
+    extra='<label>Discovery filter<select name="collection"><option value="">All records</option><option value="unesco">UNESCO components</option><option value="mapped">Sourced monument coordinates</option><option value="unmapped">Location research pending</option><option value="photos2">At least two photographs</option><option value="photos9">At least nine photographs</option><option value="photos_pending">Fewer than two photographs</option><option value="travel">Documented grade and duration</option><option value="history">Linked history chapters</option></select></label><label>Architecture<select name="feature"><option value="">All features</option><option value="gate">Gates</option><option value="bastion">Bastions</option><option value="temple">Temples</option><option value="water">Water systems</option></select></label>'
     return html.replace('<label class="check-label">',extra+'<label class="check-label">')
 def toolsbar(pre):
     return f'<nav class="discovery-tools" aria-label="Discovery tools"><a href="{pre}unesco.html">UNESCO collection</a><a href="{pre}fort-guides.html">City &amp; trekking guides</a><a href="{pre}notebook.html">My notebook</a><button type="button" data-surprise>Surprise me</button></nav>'

@@ -1,0 +1,2809 @@
+{
+  "records": 400,
+  "minimum_photos_per_record": 2,
+  "records_meeting_minimum": 192,
+  "photo_deficit": 326,
+  "unmapped": 199,
+  "entries": [
+    {
+      "slug": "ahmednagar-fort",
+      "name": "Ahmednagar Fort",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ajinkyatara",
+      "name": "Ajinkyatara",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "akluj-fort",
+      "name": "Akluj Fort",
+      "district": "Solapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "akola-fort",
+      "name": "Akola Fort",
+      "district": "Akola",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "alang-fort",
+      "name": "Alang Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ankai-fort",
+      "name": "Ankai Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "antur-fort",
+      "name": "Antur Fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "arnala-fort",
+      "name": "Arnala fort",
+      "district": "Palghar",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "asheri-fort",
+      "name": "Asheri Fort",
+      "district": "Palghar",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "avandha-fort",
+      "name": "Avandha Fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "avchitgad",
+      "name": "Avchitgad",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bahadur-fort",
+      "name": "Bahadur Fort",
+      "district": "Ahilyanagar",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "balapur-fort",
+      "name": "Balapur Fort",
+      "district": "Akola",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ballarpur-fort",
+      "name": "Ballarpur Fort",
+      "district": "Chandrapur",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bandra-fort",
+      "name": "Bandra Fort",
+      "district": "Mumbai Suburban",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bankot-fort",
+      "name": "Bankot fort",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "belapur-fort",
+      "name": "Belapur Fort",
+      "district": "Thane",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhagwantgad",
+      "name": "Bhagwantgad",
+      "district": "Sindhudurg",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhairavgad",
+      "name": "Bhairavgad",
+      "district": "Satara",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bharatgad",
+      "name": "Bharatgad",
+      "district": "Sindhudurg",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhaskargad",
+      "name": "Bhaskargad",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhorgiri-fort",
+      "name": "Bhorgiri fort",
+      "district": "Pune",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhupatgad-fort",
+      "name": "Bhupatgad Fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhushangad",
+      "name": "Bhushangad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "birwadi-fort",
+      "name": "Birwadi fort",
+      "district": "Raigad",
+      "photos": 2,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bitangad",
+      "name": "Bitangad",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "chandan-fort",
+      "name": "Chandan Fort",
+      "district": "Satara",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "chandragad-fort",
+      "name": "Chandragad Fort",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "chandwad-fort",
+      "name": "Chandwad fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "chauler-fort",
+      "name": "Chauler Fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "chavand",
+      "name": "Chavand",
+      "district": "Pune",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "dategad",
+      "name": "Dategad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "dermal-fort",
+      "name": "Dermal Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "devagiri-daulatabad",
+      "name": "Devagiri (Daulatabad)",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "devgad-fort",
+      "name": "Devgad fort",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "dhodap",
+      "name": "Dhodap",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "dongri-fort",
+      "name": "Dongri Fort",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "dronagiri-fort",
+      "name": "Dronagiri Fort",
+      "district": "Raigad",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "durgadi-fort",
+      "name": "Durgadi Fort",
+      "district": "Thane",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "fattegad",
+      "name": "Fattegad",
+      "district": "Ratnagiri",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "fort-george",
+      "name": "Fort George",
+      "district": "Mumbai City",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gagangad",
+      "name": "Gagangad",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "galna-fort",
+      "name": "Galna Fort",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gambhirgad",
+      "name": "Gambhirgad",
+      "district": "Palghar",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gavilgad",
+      "name": "Gavilgad",
+      "district": "Amravati",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ghangad",
+      "name": "Ghangad",
+      "district": "Pune",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ghodbunder-fort",
+      "name": "Ghodbunder Fort",
+      "district": "Thane",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ghosalegad-fort",
+      "name": "Ghosalegad Fort",
+      "district": "Raigad",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gopalgad-anjanvel",
+      "name": "Gopalgad (Anjanvel)",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gorakhgad",
+      "name": "Gorakhgad",
+      "district": "Thane",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gowalkot",
+      "name": "Gowalkot",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "hadsar",
+      "name": "Hadsar",
+      "district": "Pune",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "hargad-fort",
+      "name": "Hargad Fort",
+      "district": "Nashik",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "harihar",
+      "name": "Harihar",
+      "district": "Nashik",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "harishchandragad",
+      "name": "Harishchandragad",
+      "district": "Ahilyanagar",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "hatgadh-fort",
+      "name": "Hatgadh Fort",
+      "district": "Nashik",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "indori-fort",
+      "name": "Indori fort",
+      "district": "Pune",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "indrai-fort",
+      "name": "Indrai fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "irshalgad",
+      "name": "Irshalgad",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "jaigad-fort",
+      "name": "Jaigad Fort",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "jivdhan",
+      "name": "Jivdhan",
+      "district": "Pune",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kaldurg-fort",
+      "name": "Kaldurg Fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kalyangad-nandgiri",
+      "name": "Kalyangad (Nandgiri)",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kamalgad",
+      "name": "Kamalgad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kamandurg-fort",
+      "name": "Kamandurg Fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kanchana-fort",
+      "name": "Kanchana Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kandhar-fort",
+      "name": "Kandhar Fort",
+      "district": "Nanded",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kankrala",
+      "name": "Kankrala",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "karnala-fort",
+      "name": "Karnala Fort",
+      "district": "Raigad",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kavnai-fort",
+      "name": "Kavnai fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kelve-fort",
+      "name": "Kelve Fort",
+      "district": "Palghar",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "khanderi",
+      "name": "Khanderi",
+      "district": "Raigad",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kharda",
+      "name": "Kharda",
+      "district": "Ahilyanagar",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kohoj",
+      "name": "Kohoj",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kolaba-fort",
+      "name": "Kolaba Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "konkan-diva-fort",
+      "name": "Konkan Diva Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "korigad",
+      "name": "Korigad",
+      "district": "Pune",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "korlai-fort",
+      "name": "Korlai Fort",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kothaligad",
+      "name": "Kothaligad",
+      "district": "Raigad",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kulang-fort",
+      "name": "Kulang Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "kunjargad",
+      "name": "Kunjargad",
+      "district": "Ahilyanagar",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "laling-fort",
+      "name": "Laling fort",
+      "district": "Dhule",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "lingana",
+      "name": "Lingana",
+      "district": "Raigad",
+      "photos": 4,
+      "has_coordinates": false
+    },
+    {
+      "slug": "lohagad",
+      "name": "Lohagad",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "machindragad",
+      "name": "Machindragad",
+      "district": "Sangli",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "madangad-fort",
+      "name": "Madangad Fort",
+      "district": "Nashik",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahim-fort",
+      "name": "Mahim Fort",
+      "district": "Mumbai City",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahimangad",
+      "name": "Mahimangad",
+      "district": "Satara",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahipalgad",
+      "name": "Mahipalgad",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahipatgad",
+      "name": "Mahipatgad",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahuli",
+      "name": "Mahuli",
+      "district": "Thane",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahur-fort",
+      "name": "Mahur Fort",
+      "district": "Nanded",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "makrandgad",
+      "name": "Makrandgad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "malanggad",
+      "name": "Malanggad",
+      "district": "Thane",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "malegaon-fort",
+      "name": "Malegaon fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "malhargad",
+      "name": "Malhargad",
+      "district": "Pune",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mandangad-fort",
+      "name": "Mandangad fort",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mangad-fort",
+      "name": "Mangad Fort",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mangalgad",
+      "name": "Mangalgad",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "manikgad-raigad",
+      "name": "Manikgad (Raigad)",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "markanda-fort",
+      "name": "Markanda Fort",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mohandar-fort",
+      "name": "Mohandar fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mohangad",
+      "name": "Mohangad",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mora-fort",
+      "name": "Mora fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mrugagad",
+      "name": "Mrugagad",
+      "district": "Raigad",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mulher",
+      "name": "Mulher",
+      "district": "Nashik",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "murud-janjira",
+      "name": "Murud-Janjira",
+      "district": "Raigad",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "naldurg-fort",
+      "name": "Naldurg Fort",
+      "district": "Dharashiv",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "narayangad",
+      "name": "Narayangad",
+      "district": "Pune",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "narnala",
+      "name": "Narnala",
+      "district": "Akola",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "nhavigad",
+      "name": "Nhavigad",
+      "district": "Nashik",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "nimgiri-hanumantgad",
+      "name": "Nimgiri–Hanumantgad",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "nivati-fort",
+      "name": "Nivati fort",
+      "district": "Sindhudurg",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pabargad",
+      "name": "Pabargad",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "padmadurg",
+      "name": "Padmadurg",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "palgad",
+      "name": "Palgad",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pandavgad",
+      "name": "Pandavgad",
+      "district": "Satara",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "panhala-fort",
+      "name": "Panhala Fort",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "paranda-fort",
+      "name": "Paranda Fort",
+      "district": "Dharashiv",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pargadh",
+      "name": "Pargadh",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "parola-fort",
+      "name": "Parola Fort",
+      "district": "Jalgaon",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "patta-fort",
+      "name": "Patta Fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "peb-vikatgad",
+      "name": "Peb (Vikatgad)",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pisola-fort",
+      "name": "Pisola fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "prabalgad",
+      "name": "Prabalgad",
+      "district": "Raigad",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "prachitgad",
+      "name": "Prachitgad",
+      "district": "Sangli",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pratapgad",
+      "name": "Pratapgad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "purandar-fort",
+      "name": "Purandar fort",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "purnagad",
+      "name": "Purnagad",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "raigad",
+      "name": "Raigad",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "rajdher-fort",
+      "name": "Rajdher fort",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "rajgad",
+      "name": "Rajgad",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "rangana-fort",
+      "name": "Rangana Fort",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "rasalgad",
+      "name": "Rasalgad",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ratangad",
+      "name": "Ratangad",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ratnadurg",
+      "name": "Ratnadurg",
+      "district": "Ratnagiri",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "revdanda-fort",
+      "name": "Revdanda fort",
+      "district": "Raigad",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "riwa-fort",
+      "name": "Riwa Fort",
+      "district": "Mumbai City",
+      "photos": 7,
+      "has_coordinates": true
+    },
+    {
+      "slug": "rohida-fort",
+      "name": "Rohida fort",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sagargad",
+      "name": "Sagargad",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sajjangad",
+      "name": "Sajjangad",
+      "district": "Satara",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "salher",
+      "name": "Salher",
+      "district": "Nashik",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "salota-fort",
+      "name": "Salota fort",
+      "district": "Nashik",
+      "photos": 3,
+      "has_coordinates": true
+    },
+    {
+      "slug": "samangad",
+      "name": "Samangad",
+      "district": "Kolhapur",
+      "photos": 5,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sangram-durg",
+      "name": "Sangram Durg",
+      "district": "Pune",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "santoshgad",
+      "name": "Santoshgad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sarasgad",
+      "name": "Sarasgad",
+      "district": "Raigad",
+      "photos": 2,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sewri-fort",
+      "name": "Sewri Fort",
+      "district": "Mumbai City",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "shaniwar-wada",
+      "name": "Shaniwar Wada",
+      "district": "Pune",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "shirgaon-fort",
+      "name": "Shirgaon Fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "shivgad",
+      "name": "Shivgad",
+      "district": "Kolhapur",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "shivneri",
+      "name": "Shivneri",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "shrivardhan-fort",
+      "name": "Shrivardhan Fort",
+      "district": "Pune",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "siddhagad",
+      "name": "Siddhagad",
+      "district": "Thane",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sindhudurg-fort",
+      "name": "Sindhudurg Fort",
+      "district": "Sindhudurg",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sinhagad",
+      "name": "Sinhagad",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sion-hillock-fort",
+      "name": "Sion Hillock Fort",
+      "district": "Mumbai City",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sitabuldi-fort",
+      "name": "Sitabuldi Fort",
+      "district": "Nagpur",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "songir",
+      "name": "Songir",
+      "district": "Dhule",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sudhagad",
+      "name": "Sudhagad",
+      "district": "Raigad",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "sumargad",
+      "name": "Sumargad",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "surgad",
+      "name": "Surgad",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "suvarnadurg",
+      "name": "Suvarnadurg",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "takmak-fort",
+      "name": "Takmak fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "talagad",
+      "name": "Talagad",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "tandulwadi-fort",
+      "name": "Tandulwadi fort",
+      "district": "Palghar",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "tankai-fort",
+      "name": "Tankai fort",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "thalner",
+      "name": "Thalner",
+      "district": "Dhule",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "tikona",
+      "name": "Tikona",
+      "district": "Pune",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "torna-fort",
+      "name": "Torna Fort",
+      "district": "Pune",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "trimbakgad",
+      "name": "Trimbakgad",
+      "district": "Nashik",
+      "photos": 5,
+      "has_coordinates": true
+    },
+    {
+      "slug": "tringalwadi",
+      "name": "Tringalwadi",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "tung-fort",
+      "name": "Tung Fort",
+      "district": "Pune",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "udgir-fort",
+      "name": "Udgir Fort",
+      "district": "Latur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "underi",
+      "name": "Underi",
+      "district": "Raigad",
+      "photos": 6,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vairagad-fort",
+      "name": "Vairagad Fort",
+      "district": "Gadchiroli",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vairatgad-fort",
+      "name": "Vairatgad Fort",
+      "district": "Satara",
+      "photos": 4,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vandan-fort",
+      "name": "Vandan Fort",
+      "district": "Satara",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vardhangad-fort",
+      "name": "Vardhangad Fort",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "varugad",
+      "name": "Varugad",
+      "district": "Satara",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vasai-fort",
+      "name": "Vasai Fort",
+      "district": "Palghar",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vasota-fort",
+      "name": "Vasota Fort",
+      "district": "Satara",
+      "photos": 8,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vijaydurg-fort",
+      "name": "Vijaydurg Fort",
+      "district": "Sindhudurg",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "visapur-fort",
+      "name": "Visapur Fort",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vishalgad",
+      "name": "Vishalgad",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "worli-fort",
+      "name": "Worli Fort",
+      "district": "Mumbai City",
+      "photos": 9,
+      "has_coordinates": true
+    },
+    {
+      "slug": "jamgaon-fort",
+      "name": "Jamgaon Fort",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "palashi-fort",
+      "name": "Palashi Fort",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pemgiri-shahagad",
+      "name": "Pemgiri(Shahagad)",
+      "district": "Ahilyanagar",
+      "photos": 6,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dharmapuri",
+      "name": "Dharmapuri",
+      "district": "Beed",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ambagad",
+      "name": "Ambagad",
+      "district": "Bhandara",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhangsigad-bhangsi-mata-gad",
+      "name": "Bhangsigad(Bhangsi mata gad)",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "janjala-vaishagad",
+      "name": "Janjala (Vaishagad)",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vetalwadi-gad",
+      "name": "Vetalwadi Gad",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "raikot",
+      "name": "Raikot",
+      "district": "Dhule",
+      "photos": 5,
+      "has_coordinates": false
+    },
+    {
+      "slug": "amalner",
+      "name": "Amalner",
+      "district": "Jalgaon",
+      "photos": 5,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bahadarpur-fort",
+      "name": "Bahadarpur Fort",
+      "district": "Jalgaon",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pal-fort",
+      "name": "Pal Fort",
+      "district": "Jalgaon",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhudargad",
+      "name": "Bhudargad",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "gandharvgad",
+      "name": "Gandharvgad",
+      "district": "Kolhapur",
+      "photos": 8,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kalanidhigad-kalanandigad",
+      "name": "Kalanidhigad (Kalanandigad)",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mudagad",
+      "name": "Mudagad",
+      "district": "Kolhapur",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhairavgad-kothale",
+      "name": "Bhairavgad(kothale)",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kaladgad",
+      "name": "Kaladgad",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manjarsubha-fort",
+      "name": "Manjarsubha Fort",
+      "district": "Ahilyanagar",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhivagad",
+      "name": "Bhivagad",
+      "district": "Nagpur",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "nagardhan",
+      "name": "Nagardhan",
+      "district": "Nagpur",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "parvatgad",
+      "name": "Parvatgad",
+      "district": "Nashik",
+      "photos": 4,
+      "has_coordinates": false
+    },
+    {
+      "slug": "aad",
+      "name": "Aad",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": false
+    },
+    {
+      "slug": "achala",
+      "name": "Achala",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ahivant",
+      "name": "Ahivant",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ajmera",
+      "name": "Ajmera",
+      "district": "Nashik",
+      "photos": 4,
+      "has_coordinates": false
+    },
+    {
+      "slug": "anjaneri",
+      "name": "Anjaneri",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhilai-fort",
+      "name": "Bhilai Fort",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bishta",
+      "name": "Bishta",
+      "district": "Nashik",
+      "photos": 7,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dehergad-bhorgad",
+      "name": "Dehergad (Bhorgad)",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dubergad-dubera",
+      "name": "Dubergad(Dubera)",
+      "district": "Nashik",
+      "photos": 8,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dundha",
+      "name": "Dundha",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "gorakhgad-manmad",
+      "name": "Gorakhgad(Manmad)",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "karha",
+      "name": "Karha",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "katra",
+      "name": "Katra",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "khairai",
+      "name": "Khairai",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manikpunj",
+      "name": "Manikpunj",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ramshej",
+      "name": "Ramshej",
+      "district": "Nashik",
+      "photos": 5,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mordhan",
+      "name": "Mordhan",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pimpla",
+      "name": "Pimpla",
+      "district": "Nashik",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "premgiri",
+      "name": "Premgiri",
+      "district": "Nashik",
+      "photos": 7,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ranjangiri",
+      "name": "Ranjangiri",
+      "district": "Nashik",
+      "photos": 6,
+      "has_coordinates": false
+    },
+    {
+      "slug": "songad",
+      "name": "Songad",
+      "district": "Nashik",
+      "photos": 5,
+      "has_coordinates": false
+    },
+    {
+      "slug": "anghai",
+      "name": "Anghai",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kailasgad",
+      "name": "Kailasgad",
+      "district": "Pune",
+      "photos": 8,
+      "has_coordinates": false
+    },
+    {
+      "slug": "morgiri",
+      "name": "Morgiri",
+      "district": "Pune",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "chambhargad",
+      "name": "Chambhargad",
+      "district": "Raigad",
+      "photos": 8,
+      "has_coordinates": false
+    },
+    {
+      "slug": "satavali-fort",
+      "name": "Satavali Fort",
+      "district": "Ratnagiri",
+      "photos": 9,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ambolgad",
+      "name": "Ambolgad",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "asawa-fort",
+      "name": "Asawa Fort",
+      "district": "Palghar",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bahadurwadi-fort",
+      "name": "Bahadurwadi Fort",
+      "district": "Sangli",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ballalgad",
+      "name": "Ballalgad",
+      "district": "Palghar",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "balwantgad",
+      "name": "Balwantgad",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "banda-fort",
+      "name": "Banda Fort",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "barvai",
+      "name": "Barvai",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhairavgad-moroshi",
+      "name": "Bhairavgad (Moroshi)",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhandardurg",
+      "name": "Bhandardurg",
+      "district": "Thane",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhavanigad",
+      "name": "Bhavanigad",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhupalgad",
+      "name": "Bhupalgad",
+      "district": "Sangli",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dasgaon-fort",
+      "name": "Dasgaon Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dhak-bahiri",
+      "name": "Dhak-Bahiri",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dhotri-fort",
+      "name": "Dhotri Fort",
+      "district": "Solapur",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "gadgada",
+      "name": "Gadgada",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gharapuri-fort",
+      "name": "Gharapuri Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ghotawada-fort",
+      "name": "Ghotawada Fort",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "goa-fort-harnai",
+      "name": "Goa Fort (Harnai)",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "gunawantgad",
+      "name": "Gunawantgad",
+      "district": "Satara",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "hanumantgad-fukeri",
+      "name": "Hanumantgad (Fukeri)",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "jangli-jaigad",
+      "name": "Jangli Jaigad",
+      "district": "Satara",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "jawlya",
+      "name": "Jawlya",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kanakdurg",
+      "name": "Kanakdurg",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kanhergad-nashik",
+      "name": "Kanhergad (Nashik)",
+      "district": "Nashik",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kenjalgad",
+      "name": "Kenjalgad",
+      "district": "Satara",
+      "photos": 2,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kharepatan-fort",
+      "name": "Kharepatan Fort",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "khubladha-fort",
+      "name": "Khubladha Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "koldurg",
+      "name": "Koldurg",
+      "district": "Sangli",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kolkewadi-fort",
+      "name": "Kolkewadi Fort",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kondhavi-fort",
+      "name": "Kondhavi Fort",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kotkamate-fort",
+      "name": "Kotkamate Fort",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kurdugad",
+      "name": "Kurdugad",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "machnur-fort",
+      "name": "Machnur Fort",
+      "district": "Solapur",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "madh-fort",
+      "name": "Madh Fort",
+      "district": "Mumbai Suburban",
+      "photos": 2,
+      "has_coordinates": true
+    },
+    {
+      "slug": "mahadevgad-amboli",
+      "name": "Mahadevgad (Amboli)",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mahimatgad",
+      "name": "Mahimatgad",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mangalwedha-fort",
+      "name": "Mangalwedha Fort",
+      "district": "Solapur",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manikdurg",
+      "name": "Manikdurg",
+      "district": "Ratnagiri",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manohar-mansantoshgad",
+      "name": "Manohar–Mansantoshgad",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "nagla-bunder-fort",
+      "name": "Nagla Bunder Fort",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "nanded-fort",
+      "name": "Nanded Fort",
+      "district": "Nanded",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "narayangad-amboli",
+      "name": "Narayangad (Amboli)",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "padargad",
+      "name": "Padargad",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "padmagad-malvan",
+      "name": "Padmagad (Malvan)",
+      "district": "Sindhudurg",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "panhaledurg-raigad",
+      "name": "Panhaledurg (Raigad)",
+      "district": "Raigad",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "panhalekaji-fort",
+      "name": "Panhalekaji Fort",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "piliv-fort",
+      "name": "Piliv Fort",
+      "district": "Solapur",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pimplas-kot",
+      "name": "Pimplas Kot",
+      "district": "Thane",
+      "photos": 1,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ausa-fort",
+      "name": "Ausa Fort",
+      "district": "Latur",
+      "photos": 1,
+      "has_coordinates": true
+    },
+    {
+      "slug": "solapur-bhuikot-fort",
+      "name": "Solapur Bhuikot Fort",
+      "district": "Solapur",
+      "photos": 2,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhairavgad-shirpunje",
+      "name": "Bhairavgad (Shirpunje)",
+      "district": "Ahilyanagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "achalpur-fort",
+      "name": "Achalpur Fort",
+      "district": "Amravati",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dharur-fort",
+      "name": "Dharur Fort",
+      "district": "Beed",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "pauni-fort",
+      "name": "Pauni Fort",
+      "district": "Bhandara",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mailagad",
+      "name": "Mailagad",
+      "district": "Buldhana",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "chandrapur-fort",
+      "name": "Chandrapur Fort",
+      "district": "Chandrapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manikgad-chandrapur",
+      "name": "Manikgad (Chandrapur)",
+      "district": "Chandrapur",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhandak-fort",
+      "name": "Bhandak Fort",
+      "district": "Chandrapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "baitulwadi-fort",
+      "name": "Baitulwadi Fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "taltam-fort",
+      "name": "Taltam Fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhamer-fort",
+      "name": "Bhamer Fort",
+      "district": "Dhule",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "tipagad",
+      "name": "Tipagad",
+      "district": "Gadchiroli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pratapgad-gondia",
+      "name": "Pratapgad (Gondia)",
+      "district": "Gondia",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "padlela-fort",
+      "name": "Padlela Fort",
+      "district": "Hingoli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "yawal-fort",
+      "name": "Yawal Fort",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "rohilgad",
+      "name": "Rohilgad",
+      "district": "Jalna",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pavangad",
+      "name": "Pavangad",
+      "district": "Kolhapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bombay-castle",
+      "name": "Bombay Castle",
+      "district": "Mumbai City",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mazagaon-fort",
+      "name": "Mazagaon Fort",
+      "district": "Mumbai City",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ramtek-fort",
+      "name": "Ramtek Fort",
+      "district": "Nagpur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dongartal-fort",
+      "name": "Dongartal Fort",
+      "district": "Nagpur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "umred-fort",
+      "name": "Umred Fort",
+      "district": "Nagpur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bahula-fort",
+      "name": "Bahula Fort",
+      "district": "Nashik",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "koldher-fort",
+      "name": "Koldher Fort",
+      "district": "Nashik",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ravlya-fort",
+      "name": "Ravlya Fort",
+      "district": "Nashik",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "durg-bhandar",
+      "name": "Durg Bhandar",
+      "district": "Nashik",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vaghera-fort",
+      "name": "Vaghera Fort",
+      "district": "Nashik",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dativare-fort",
+      "name": "Dativare Fort",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "bhavangad",
+      "name": "Bhavangad",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "danda-fort",
+      "name": "Danda Fort",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kelve-pankot",
+      "name": "Kelve Pankot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "tarapur-fort",
+      "name": "Tarapur Fort",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pathri-fort",
+      "name": "Pathri Fort",
+      "district": "Parbhani",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "manaranjan-fort",
+      "name": "Manaranjan Fort",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vajragad-rudramal",
+      "name": "Vajragad (Rudramal)",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dhawalgad",
+      "name": "Dhawalgad",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "jadhavgadh",
+      "name": "Jadhavgadh",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "hirakot",
+      "name": "Hirakot",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sondai",
+      "name": "Sondai",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sankshi",
+      "name": "Sankshi",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sarjekot-alibag",
+      "name": "Sarjekot (Alibag)",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kadasari-fort",
+      "name": "Kadasari Fort",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "polai-fort",
+      "name": "Polai Fort",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "songiri-roha",
+      "name": "Songiri (Roha)",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "yashwantgad-nate",
+      "name": "Yashwantgad (Nate)",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "vijaygad",
+      "name": "Vijaygad",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ramdurg",
+      "name": "Ramdurg",
+      "district": "Sangli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vilasgad",
+      "name": "Vilasgad",
+      "district": "Sangli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sadashivgad",
+      "name": "Sadashivgad",
+      "district": "Satara",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vasantgad",
+      "name": "Vasantgad",
+      "district": "Satara",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "yashwantgad-redi",
+      "name": "Yashwantgad (Redi)",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": true
+    },
+    {
+      "slug": "ramgad",
+      "name": "Ramgad",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "rajkot",
+      "name": "Rajkot",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sarjekot-malvan",
+      "name": "Sarjekot (Malvan)",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "siddhagad-malvan",
+      "name": "Siddhagad (Malvan)",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vetalgad",
+      "name": "Vetalgad",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "karmala-fort",
+      "name": "Karmala Fort",
+      "district": "Solapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "chanderi",
+      "name": "Chanderi",
+      "district": "Thane",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "gumtara-fort",
+      "name": "Gumtara Fort",
+      "district": "Thane",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "paunar-fort",
+      "name": "Paunar Fort",
+      "district": "Wardha",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "amner-fort",
+      "name": "Amner Fort",
+      "district": "Amravati",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "teliyagad",
+      "name": "Teliyagad",
+      "district": "Akola",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "wari-bhairavgad",
+      "name": "Wari Bhairavgad",
+      "district": "Akola",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sakharkheda",
+      "name": "Sakharkheda",
+      "district": "Buldhana",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kala-kot",
+      "name": "Kala Kot",
+      "district": "Buldhana",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "gondhanapur",
+      "name": "Gondhanapur",
+      "district": "Buldhana",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "ajanta-kot",
+      "name": "Ajanta Kot",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "fardapur",
+      "name": "Fardapur",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "lahugad",
+      "name": "Lahugad",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "lonza",
+      "name": "Lonza",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pedka-fort",
+      "name": "Pedka Fort",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sutonda",
+      "name": "Sutonda",
+      "district": "Chhatrapati Sambhajinagar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sindkheda",
+      "name": "Sindkheda",
+      "district": "Dhule",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kanhergad-jalgaon",
+      "name": "Kanhergad (Jalgaon)",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "khandragad",
+      "name": "Khandragad",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "rajdeher-jalgaon",
+      "name": "Rajdeher (Jalgaon)",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "trivenigad",
+      "name": "Trivenigad",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "tondapur",
+      "name": "Tondapur",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "vichkhed",
+      "name": "Vichkhed",
+      "district": "Jalgaon",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mastgad",
+      "name": "Mastgad",
+      "district": "Jalna",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "erangal",
+      "name": "Erangal",
+      "district": "Mumbai Suburban",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "adam-fort",
+      "name": "Adam Fort",
+      "district": "Nagpur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "akrani-mahal",
+      "name": "Akrani Mahal",
+      "district": "Nandurbar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "nandurbar-fort",
+      "name": "Nandurbar Fort",
+      "district": "Nandurbar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dahanu-fort",
+      "name": "Dahanu Fort",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "agashi-kot",
+      "name": "Agashi Kot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dahisar-kot",
+      "name": "Dahisar Kot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "khatale-kot",
+      "name": "Khatale Kot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kital-kot",
+      "name": "Kital Kot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kore-kot",
+      "name": "Kore Kot",
+      "district": "Palghar",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "chas-gadhi",
+      "name": "Chas Gadhi",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "wafgaon-fort",
+      "name": "Wafgaon Fort",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "daulatmangal-fort",
+      "name": "Daulatmangal Fort",
+      "district": "Pune",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhivgad-karjat",
+      "name": "Bhivgad (Karjat)",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "daulatgad",
+      "name": "Daulatgad",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "samrajgad",
+      "name": "Samrajgad",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "madgad",
+      "name": "Madgad",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mirgad",
+      "name": "Mirgad",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "agar-kot",
+      "name": "Agar Kot",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "pachad-kot",
+      "name": "Pachad Kot",
+      "district": "Raigad",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dushalgad",
+      "name": "Dushalgad",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kasardurg",
+      "name": "Kasardurg",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "machaldurg",
+      "name": "Machaldurg",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "navtedurg",
+      "name": "Navtedurg",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "padmanabhdurg",
+      "name": "Padmanabhdurg",
+      "district": "Ratnagiri",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "miraj-fort",
+      "name": "Miraj Fort",
+      "district": "Sangli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "juna-panhala",
+      "name": "Juna Panhala",
+      "district": "Sangli",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "dongaraigad",
+      "name": "Dongaraigad",
+      "district": "Satara",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mahimandangad",
+      "name": "Mahimandangad",
+      "district": "Satara",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "sadanandgad",
+      "name": "Sadanandgad",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "bhairavgad-sindhudurg",
+      "name": "Bhairavgad (Sindhudurg)",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "songad-sindhudurg",
+      "name": "Songad (Sindhudurg)",
+      "district": "Sindhudurg",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "mohol-kot",
+      "name": "Mohol Kot",
+      "district": "Solapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "madha-kot",
+      "name": "Madha Kot",
+      "district": "Solapur",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "firang-kot",
+      "name": "Firang Kot",
+      "district": "Thane",
+      "photos": 0,
+      "has_coordinates": false
+    },
+    {
+      "slug": "kambe-kot",
+      "name": "Kambe Kot",
+      "district": "Thane",
+      "photos": 0,
+      "has_coordinates": false
+    }
+  ]
+}

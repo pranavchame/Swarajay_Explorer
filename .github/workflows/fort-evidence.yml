@@ -1,0 +1,36 @@
+name: Enrich fort photography and map evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - maintenance/import_commons.py
+      - .github/workflows/fort-evidence.yml
+permissions:
+  contents: write
+concurrency:
+  group: fort-evidence-main
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - run: python -B maintenance/import_commons.py
+      - run: python -B scripts/build_site.py
+      - name: Publish validated source assets and generated pages
+        run: |
+          git config user.name "Swarajya Explorer evidence importer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import source-matched licensed fort photographs and map evidence"
+          git push origin HEAD:main

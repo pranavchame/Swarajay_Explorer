@@ -94,7 +94,9 @@ def metadata(doc, base, path, fort, pics, last_modified, adsense_publisher):
         district = fort["district"]
         name = fort["name"]
         fort_name = name if "fort" in name.lower() else name + " Fort"
-        title = f'{fort_name}, {district} | Swarajya Explorer'
+        topic = 'History' if fort.get('history') else 'Heritage Record'
+        if pics: topic += ' & Photos'
+        title = f'{fort_name}, {district} — {topic} | Swarajya Explorer'
         # Keep descriptions faithful to the information actually present in the entry.
         facets = []
         if pics:
@@ -109,6 +111,9 @@ def metadata(doc, base, path, fort, pics, last_modified, adsense_publisher):
             facets = [", ".join(facets[:-1]) + " and " + facets[-1]]
         suffix = " Explore " + facets[0] + "." if facets else " Read the field reference and see which details still need verification."
         desc = f'{fort_name} in {district}, Maharashtra.' + suffix
+        if fort.get('history'):
+            detail = fort['history'].split('. ',1)[0].strip().rstrip('.')
+            if 12 < len(detail) < 130: desc = f'{fort_name}, {district}: {detail}.' + suffix
     share_url = urljoin(base, share)
     photo_alt = f'{fort["name"]} · Swarajya Explorer' if fort else "Swarajya Explorer · Maharashtra fort guide"
     doc = replace_title(doc, title)
@@ -252,6 +257,16 @@ def publish(root, paths, forts, explicit=None):
     # Link users to the official PDF via its contextual and attributed brochure page.
     ET.indent(tree, space="  ")
     ET.ElementTree(tree).write(root / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    # Lightweight alternate sitemap excludes image extensions for crawler diagnosis.
+    simple = ET.Element(f"{{{SITEMAP}}}urlset")
+    for row in rows:
+        if row["path"] not in fort_by_path: continue
+        node = ET.SubElement(simple, f"{{{SITEMAP}}}url")
+        ET.SubElement(node, f"{{{SITEMAP}}}loc").text = row["canonical_url"]
+        if row["last_modified"]: ET.SubElement(node, f"{{{SITEMAP}}}lastmod").text = row["last_modified"]
+    ET.indent(simple, space="  ")
+    ET.ElementTree(simple).write(root / "sitemap-forts.xml", encoding="utf-8", xml_declaration=True)
+    (root / "sitemap-test.txt").write_text("\n".join(row["canonical_url"] for row in rows)+"\n", encoding="utf-8")
     (root / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: " + urljoin(base, "sitemap.xml") + "\n", encoding="utf8")
     fix_not_found(root)
     redirects(root, set(paths))

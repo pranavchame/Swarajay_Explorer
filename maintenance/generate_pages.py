@@ -17,6 +17,8 @@ EVENTS=json.loads((ROOT/"data/heritage-events.json").read_text(encoding="utf-8")
 import heritage_content
 heritage_content.enrich(DATA)
 edition.prepare(DATA,EVENTS)
+for fort in DATA:
+ fort['photo_count']=len(GALLERY.get(fort['slug'],[]))
 ILL='assets/images/illustrations/sahyadri.webp'
 for f in DATA:
  for key in ['best_season','duration','difficulty']:
@@ -70,7 +72,9 @@ import home_editorial
 home=home_editorial.render(DATA,GALLERY,EVENTS,design.home(DATA,GALLERY,EVENTS))
 atlas_banner="<section class=\"wrap section\"><p class=\"eyebrow\">NEW · HERITAGE ATLAS</p><h2>Explore the forts beyond the familiar.</h2><p>Browse published fort guides, additional district-wise research leads, photo coverage and the history of Maratha resistance.</p><p><a class=\"button\" href=\"heritage-atlas.html\">Open Heritage Atlas</a></p></section>"
 home+=atlas_banner
-home+='<section class="wrap section"><h2>Catalogue coverage</h2><p>Inventory-listed records require independent identity and history review; missing photographs are not replaced with documentary claims.</p></section>'
+photo_ready=sum(f['photo_count']>=2 for f in DATA)
+coverage=f'<section class="wrap section"><h2>Catalogue coverage</h2><p>{photo_ready} of {len(DATA)} records have at least two credited photographs; {VERIFIED} have source-referenced monument coordinates. Inventory-only records require independent review.</p><p><a href="forts.html?collection=photos2">Browse two-photo guides</a> · <a href="forts.html?collection=photos_pending">Browse photography gaps</a> · <a href="maps.html?collection=unmapped">Browse locations needing evidence</a></p></section>'
+home+=coverage
 write('index.html',page('Maharashtra forts, stories & adventures','Discover Maharashtra’s forts with sourced histories, genuine photographs, district guides and an interactive fort map.',home,active='Home'))
 def controls(district=None):
  return edition.controls(f'''<form id="filters" class="filters" role="search"><div class="filter-search"><label for="search">Search forts</label><input id="search" name="q" type="search" placeholder="Name, alternate name, district or region" list="directory-suggestions"><datalist id="directory-suggestions">{''.join('<option value="'+e(f['name'])+'">' for f in DATA)}</datalist></div><div><label for="district">District</label><select id="district" name="district"><option value="">All districts</option>{''.join('<option'+(' selected' if d==district else '')+'>'+e(d)+'</option>' for d in sorted(COUNTS))}</select></div><div><label for="region">Region</label><select id="region" name="region"><option value="">All regions</option>{''.join('<option>'+e(r)+'</option>' for r in sorted(set(f['region'] for f in DATA)))}</select></div><div><label for="type">Fort type</label><select id="type" name="type"><option value="">All types</option>{''.join('<option>'+e(t)+'</option>' for t in sorted(set(f['type'] for f in DATA)))}</select></div><div><label for="difficulty">Trek grade</label><select id="difficulty" name="difficulty"><option value="">All grades</option><option>Easy</option><option>Moderate</option><option>Difficult</option><option>Very Difficult</option><option value="unknown">Not documented</option></select></div><div><label for="sort">Sort by</label><select id="sort" name="sort"><option value="name">Name A–Z</option><option value="district">District</option></select></div><label>Visit recommendation<select name="recommendation"><option value="">All recommendations</option><option>Visit</option><option>Recommended</option><option>Must Visit</option><option>Most Recommended</option></select></label><label class="check-label"><input type="checkbox" id="saved-only"> Saved forts</label><button type="reset" class="clear-button">Clear filters ↺</button></form>''')
@@ -78,7 +82,7 @@ def directory(district=None,pre=''):
  subset=sorted((f for f in DATA if not district or f['district']==district),key=edition.rank)
  return intro('FOLLOW YOUR CURIOSITY',e(district)+' forts' if district else 'Find your next <em>adventure.</em>',f'Explore {len(subset)} fort and fortification records'+(' in '+e(district) if district else ' across Maharashtra')+'. Start with familiar forts or filter by district, landscape and architecture. The default order is an editorial selection of major forts, followed by visit recommendation and name.')+f'''<section class="wrap directory" data-directory data-fixed-district="{e(district or '')}">{edition.toolsbar(pre)}{controls(district)}<div class="results-bar"><p id="results-count" role="status" aria-live="polite">{len(subset)} forts to explore</p><a href="{pre}maps.html{('?district='+urllib_quote(district)) if district else ''}" class="plain-link">Explore on map ⌖</a></div><div id="results" class="card-grid">{''.join(card(f,pre) for f in subset[:18])}</div><div id="no-results" class="empty-state" hidden><h2>No forts found</h2><p>Try another name or clear a filter to explore more places.</p><button id="empty-clear" class="outline-button">Clear all filters</button></div><button id="load-more" class="outline-button load-more" hidden>Show more forts</button><noscript><p>Browse the <a href="{pre}sitemap.html">complete fort index</a> or enable JavaScript for all filters.</p></noscript><p class="data-note">Trek grades are source descriptions, not current safety assessments. Missing details are shown as undocumented. <a href="{pre}about.html#method">Read our research approach</a>.</p></section>'''
 from urllib.parse import quote as urllib_quote
-write('forts.html',page('Explore all Maharashtra forts',f'Search {len(DATA)} Maharashtra forts by name, district, region, type and documented trek grade.',directory()+atlas_banner,active='Explore forts'))
+write('forts.html',page('Explore all Maharashtra forts',f'Search {len(DATA)} Maharashtra forts by name, district, region, type and documented trek grade.',directory()+coverage+atlas_banner,active='Explore forts'))
 for d in sorted(COUNTS):write('districts/'+ds(d)+'/index.html',page(d+' forts',f'Explore {COUNTS[d]} forts in {d}, Maharashtra, with history, photographs and map locations.',directory(d,'../../'),pre='../../',active='Districts'))
 distpage=intro('A DIFFERENT STORY IN EVERY DIRECTION','Explore by <em>district.</em>',f'{len(COUNTS)} districts represented in this catalogue.')
 for region in sorted(set(f['region'] for f in DATA)):
@@ -94,7 +98,8 @@ for f in DATA:
  body=edition.fort_details(f,design.fort(f,DATA,GALLERY,EVENTS))
  body=body.replace('<section id="references"',content.section(f)+'<section id="references"')
  if f.get('catalogue_tier'):
-  status='Source overview; photo research pending' if f.get('history') else 'Inventory-listed; identity and chronology pending review'
+  status='Source overview' if f.get('history') else 'Inventory-listed; identity and chronology pending review'
+  if f['photo_count']<2:status+='; photographic coverage incomplete'
   body=body.replace('<section id="fort-history"', '<p class="wrap data-note">'+e(status)+'</p><section id="fort-history"',1)
   body=body.replace('<div class="photography-pending">','<div class="photography-pending"><p><a href="'+e(f['photo_research_url'])+'">Research photographs in Wikimedia Commons ↗</a></p>',1)
  schema={'@context':'https://schema.org','@type':'LandmarksOrHistoricalBuildings','name':f['name'],'description':f['history'] or f['significance'],'address':{'@type':'PostalAddress','addressRegion':'Maharashtra','addressLocality':f['district'],'addressCountry':'IN'},'sameAs':[r['url'] for r in f['references']]}
