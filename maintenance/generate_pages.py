@@ -123,7 +123,7 @@ write('404.html',page('Page not found','Return to the Swarajya Explorers fort di
 aliases_legacy={'contact.html':'about.html#connect','Homepage.html':'index.html','Maps.html':'maps.html','fortE.html':'forts.html','ahmdnagar.html':'districts/ahilyanagar/index.html','kholapur.html':'districts/kolhapur/index.html','kolhapur.html':'districts/kolhapur/index.html','nashik.html':'districts/nashik/index.html','palghar.html':'districts/palghar/index.html','pune.html':'districts/pune/index.html','raigad.html':'districts/raigad/index.html','raigad1.html':'forts/raigad/index.html','ratnagiri.html':'districts/ratnagiri/index.html','satara.html':'districts/satara/index.html','satar.html':'districts/satara/index.html','sindudurg.html':'districts/sindhudurg/index.html','sindudurga.html':'districts/sindhudurg/index.html','solapur.html':'districts/solapur/index.html','thane.html':'districts/thane/index.html'}
 aliases_legacy.update(json.loads((ROOT/'data/legacy-redirects.json').read_text(encoding='utf8')))
 for old,dest in aliases_legacy.items():
- if old in {f['url'] for f in DATA}:continue
+ if old in {f['url'] for f in DATA} or old in {'districts/'+ds(d)+'/index.html' for d in COUNTS}:continue
  if old.lower()==dest.lower():continue # Case-only aliases overwrite the real file on Windows.
  write(old,f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="refresh" content="0;url={dest}"><meta name="robots" content="noindex"><title>Moved | Swarajya Explorers</title></head><body><p>This page has moved. <a href="{dest}">Continue to Swarajya Explorers</a>.</p></body></html>')
 write('.nojekyll','')
