@@ -1,0 +1,2342 @@
+{
+  "date": "2026-12-16",
+  "records": [
+    {
+      "slug": "akola-fort",
+      "name": "Akola Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 1,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "antur-fort",
+      "name": "Antur Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 40,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "arnala-fort",
+      "name": "Arnala fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 29,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "avandha-fort",
+      "name": "Avandha Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "bahadur-fort",
+      "name": "Bahadur Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "balapur-fort",
+      "name": "Balapur Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ballarpur-fort",
+      "name": "Ballarpur Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "chandan-fort",
+      "name": "Chandan Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "chandwad-fort",
+      "name": "Chandwad fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 7,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "chauler-fort",
+      "name": "Chauler Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 1,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "devgad-fort",
+      "name": "Devgad fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 10,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "dhodap",
+      "name": "Dhodap",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 12,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "dongri-fort",
+      "name": "Dongri Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 2,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "fort-george",
+      "name": "Fort George",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "ghangad",
+      "name": "Ghangad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "indori-fort",
+      "name": "Indori fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 6,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "irshalgad",
+      "name": "Irshalgad",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 8,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "kanchana-fort",
+      "name": "Kanchana Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "kandhar-fort",
+      "name": "Kandhar Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 18,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "kharda",
+      "name": "Kharda",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kolaba-fort",
+      "name": "Kolaba Fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 12,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "konkan-diva-fort",
+      "name": "Konkan Diva Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 4,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "lingana",
+      "name": "Lingana",
+      "before": 4,
+      "after": 4,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "machindragad",
+      "name": "Machindragad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "mahim-fort",
+      "name": "Mahim Fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 21,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "mahipatgad",
+      "name": "Mahipatgad",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 6,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "mahur-fort",
+      "name": "Mahur Fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 16,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "malegaon-fort",
+      "name": "Malegaon fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 10,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "manikgad-raigad",
+      "name": "Manikgad (Raigad)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mohandar-fort",
+      "name": "Mohandar fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 1,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "mora-fort",
+      "name": "Mora fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "naldurg-fort",
+      "name": "Naldurg Fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 47,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "narnala",
+      "name": "Narnala",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 12,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "padmadurg",
+      "name": "Padmadurg",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "paranda-fort",
+      "name": "Paranda Fort",
+      "before": 1,
+      "after": 2,
+      "candidate_count": 19,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "patta-fort",
+      "name": "Patta Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 6,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "samangad",
+      "name": "Samangad",
+      "before": 5,
+      "after": 5,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "sangram-durg",
+      "name": "Sangram Durg",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "shaniwar-wada",
+      "name": "Shaniwar Wada",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "shivgad",
+      "name": "Shivgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 4,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "shrivardhan-fort",
+      "name": "Shrivardhan Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sitabuldi-fort",
+      "name": "Sitabuldi Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 2,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "surgad",
+      "name": "Surgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 7,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "talagad",
+      "name": "Talagad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "tankai-fort",
+      "name": "Tankai fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 1,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "vairagad-fort",
+      "name": "Vairagad Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 5,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "vandan-fort",
+      "name": "Vandan Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "jamgaon-fort",
+      "name": "Jamgaon Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "palashi-fort",
+      "name": "Palashi Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pemgiri-shahagad",
+      "name": "Pemgiri(Shahagad)",
+      "before": 6,
+      "after": 6,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dharmapuri",
+      "name": "Dharmapuri",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ambagad",
+      "name": "Ambagad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhangsigad-bhangsi-mata-gad",
+      "name": "Bhangsigad(Bhangsi mata gad)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "janjala-vaishagad",
+      "name": "Janjala (Vaishagad)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vetalwadi-gad",
+      "name": "Vetalwadi Gad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "raikot",
+      "name": "Raikot",
+      "before": 5,
+      "after": 5,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "amalner",
+      "name": "Amalner",
+      "before": 5,
+      "after": 5,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bahadarpur-fort",
+      "name": "Bahadarpur Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pal-fort",
+      "name": "Pal Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhudargad",
+      "name": "Bhudargad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "gandharvgad",
+      "name": "Gandharvgad",
+      "before": 8,
+      "after": 8,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kalanidhigad-kalanandigad",
+      "name": "Kalanidhigad (Kalanandigad)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mudagad",
+      "name": "Mudagad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhairavgad-kothale",
+      "name": "Bhairavgad(kothale)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kaladgad",
+      "name": "Kaladgad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "manjarsubha-fort",
+      "name": "Manjarsubha Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhivagad",
+      "name": "Bhivagad",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "nagardhan",
+      "name": "Nagardhan",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "parvatgad",
+      "name": "Parvatgad",
+      "before": 4,
+      "after": 4,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "aad",
+      "name": "Aad",
+      "before": 8,
+      "after": 8,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "achala",
+      "name": "Achala",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "ahivant",
+      "name": "Ahivant",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "ajmera",
+      "name": "Ajmera",
+      "before": 4,
+      "after": 4,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "anjaneri",
+      "name": "Anjaneri",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhilai-fort",
+      "name": "Bhilai Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bishta",
+      "name": "Bishta",
+      "before": 7,
+      "after": 7,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dehergad-bhorgad",
+      "name": "Dehergad (Bhorgad)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dubergad-dubera",
+      "name": "Dubergad(Dubera)",
+      "before": 8,
+      "after": 8,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dundha",
+      "name": "Dundha",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "gorakhgad-manmad",
+      "name": "Gorakhgad(Manmad)",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "karha",
+      "name": "Karha",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "katra",
+      "name": "Katra",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "khairai",
+      "name": "Khairai",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "manikpunj",
+      "name": "Manikpunj",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ramshej",
+      "name": "Ramshej",
+      "before": 5,
+      "after": 5,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "mordhan",
+      "name": "Mordhan",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pimpla",
+      "name": "Pimpla",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "premgiri",
+      "name": "Premgiri",
+      "before": 7,
+      "after": 7,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ranjangiri",
+      "name": "Ranjangiri",
+      "before": 6,
+      "after": 6,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "songad",
+      "name": "Songad",
+      "before": 5,
+      "after": 5,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "anghai",
+      "name": "Anghai",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kailasgad",
+      "name": "Kailasgad",
+      "before": 8,
+      "after": 8,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "morgiri",
+      "name": "Morgiri",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "chambhargad",
+      "name": "Chambhargad",
+      "before": 8,
+      "after": 8,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "satavali-fort",
+      "name": "Satavali Fort",
+      "before": 9,
+      "after": 9,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ambolgad",
+      "name": "Ambolgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "asawa-fort",
+      "name": "Asawa Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bahadurwadi-fort",
+      "name": "Bahadurwadi Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ballalgad",
+      "name": "Ballalgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "balwantgad",
+      "name": "Balwantgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "banda-fort",
+      "name": "Banda Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "barvai",
+      "name": "Barvai",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhairavgad-moroshi",
+      "name": "Bhairavgad (Moroshi)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhandardurg",
+      "name": "Bhandardurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhavanigad",
+      "name": "Bhavanigad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhupalgad",
+      "name": "Bhupalgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dasgaon-fort",
+      "name": "Dasgaon Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dhak-bahiri",
+      "name": "Dhak-Bahiri",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dhotri-fort",
+      "name": "Dhotri Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "gadgada",
+      "name": "Gadgada",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "gharapuri-fort",
+      "name": "Gharapuri Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ghotawada-fort",
+      "name": "Ghotawada Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "goa-fort-harnai",
+      "name": "Goa Fort (Harnai)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "gunawantgad",
+      "name": "Gunawantgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "hanumantgad-fukeri",
+      "name": "Hanumantgad (Fukeri)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 4,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "jangli-jaigad",
+      "name": "Jangli Jaigad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "jawlya",
+      "name": "Jawlya",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kanakdurg",
+      "name": "Kanakdurg",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kanhergad-nashik",
+      "name": "Kanhergad (Nashik)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kenjalgad",
+      "name": "Kenjalgad",
+      "before": 2,
+      "after": 2,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kharepatan-fort",
+      "name": "Kharepatan Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "khubladha-fort",
+      "name": "Khubladha Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "koldurg",
+      "name": "Koldurg",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kolkewadi-fort",
+      "name": "Kolkewadi Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kondhavi-fort",
+      "name": "Kondhavi Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kotkamate-fort",
+      "name": "Kotkamate Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kurdugad",
+      "name": "Kurdugad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "machnur-fort",
+      "name": "Machnur Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mahadevgad-amboli",
+      "name": "Mahadevgad (Amboli)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mahimatgad",
+      "name": "Mahimatgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mangalwedha-fort",
+      "name": "Mangalwedha Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "manikdurg",
+      "name": "Manikdurg",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "manohar-mansantoshgad",
+      "name": "Manohar–Mansantoshgad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "nagla-bunder-fort",
+      "name": "Nagla Bunder Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "nanded-fort",
+      "name": "Nanded Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "narayangad-amboli",
+      "name": "Narayangad (Amboli)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "padargad",
+      "name": "Padargad",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "padmagad-malvan",
+      "name": "Padmagad (Malvan)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "panhaledurg-raigad",
+      "name": "Panhaledurg (Raigad)",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "panhalekaji-fort",
+      "name": "Panhalekaji Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "piliv-fort",
+      "name": "Piliv Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pimplas-kot",
+      "name": "Pimplas Kot",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ausa-fort",
+      "name": "Ausa Fort",
+      "before": 1,
+      "after": 1,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhairavgad-shirpunje",
+      "name": "Bhairavgad (Shirpunje)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "achalpur-fort",
+      "name": "Achalpur Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dharur-fort",
+      "name": "Dharur Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pauni-fort",
+      "name": "Pauni Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mailagad",
+      "name": "Mailagad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "chandrapur-fort",
+      "name": "Chandrapur Fort",
+      "before": 0,
+      "after": 2,
+      "candidate_count": 40,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "manikgad-chandrapur",
+      "name": "Manikgad (Chandrapur)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 7,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "bhandak-fort",
+      "name": "Bhandak Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "baitulwadi-fort",
+      "name": "Baitulwadi Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "taltam-fort",
+      "name": "Taltam Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhamer-fort",
+      "name": "Bhamer Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "tipagad",
+      "name": "Tipagad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pratapgad-gondia",
+      "name": "Pratapgad (Gondia)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "padlela-fort",
+      "name": "Padlela Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "yawal-fort",
+      "name": "Yawal Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "rohilgad",
+      "name": "Rohilgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pavangad",
+      "name": "Pavangad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "bombay-castle",
+      "name": "Bombay Castle",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mazagaon-fort",
+      "name": "Mazagaon Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ramtek-fort",
+      "name": "Ramtek Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dongartal-fort",
+      "name": "Dongartal Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "umred-fort",
+      "name": "Umred Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bahula-fort",
+      "name": "Bahula Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "koldher-fort",
+      "name": "Koldher Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "ravlya-fort",
+      "name": "Ravlya Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "durg-bhandar",
+      "name": "Durg Bhandar",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vaghera-fort",
+      "name": "Vaghera Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dativare-fort",
+      "name": "Dativare Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhavangad",
+      "name": "Bhavangad",
+      "before": 0,
+      "after": 1,
+      "candidate_count": 3,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "danda-fort",
+      "name": "Danda Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kelve-pankot",
+      "name": "Kelve Pankot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "tarapur-fort",
+      "name": "Tarapur Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pathri-fort",
+      "name": "Pathri Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "manaranjan-fort",
+      "name": "Manaranjan Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vajragad-rudramal",
+      "name": "Vajragad (Rudramal)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dhawalgad",
+      "name": "Dhawalgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "jadhavgadh",
+      "name": "Jadhavgadh",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "hirakot",
+      "name": "Hirakot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sondai",
+      "name": "Sondai",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sankshi",
+      "name": "Sankshi",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sarjekot-alibag",
+      "name": "Sarjekot (Alibag)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kadasari-fort",
+      "name": "Kadasari Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "polai-fort",
+      "name": "Polai Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "songiri-roha",
+      "name": "Songiri (Roha)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "yashwantgad-nate",
+      "name": "Yashwantgad (Nate)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": null
+    },
+    {
+      "slug": "vijaygad",
+      "name": "Vijaygad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": true,
+      "note": null
+    },
+    {
+      "slug": "ramdurg",
+      "name": "Ramdurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vilasgad",
+      "name": "Vilasgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sadashivgad",
+      "name": "Sadashivgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vasantgad",
+      "name": "Vasantgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "yashwantgad-redi",
+      "name": "Yashwantgad (Redi)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ramgad",
+      "name": "Ramgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "rajkot",
+      "name": "Rajkot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sarjekot-malvan",
+      "name": "Sarjekot (Malvan)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "siddhagad-malvan",
+      "name": "Siddhagad (Malvan)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vetalgad",
+      "name": "Vetalgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "karmala-fort",
+      "name": "Karmala Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "chanderi",
+      "name": "Chanderi",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "gumtara-fort",
+      "name": "Gumtara Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "paunar-fort",
+      "name": "Paunar Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "amner-fort",
+      "name": "Amner Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "teliyagad",
+      "name": "Teliyagad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "wari-bhairavgad",
+      "name": "Wari Bhairavgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sakharkheda",
+      "name": "Sakharkheda",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kala-kot",
+      "name": "Kala Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "gondhanapur",
+      "name": "Gondhanapur",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "ajanta-kot",
+      "name": "Ajanta Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "fardapur",
+      "name": "Fardapur",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "lahugad",
+      "name": "Lahugad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "lonza",
+      "name": "Lonza",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pedka-fort",
+      "name": "Pedka Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sutonda",
+      "name": "Sutonda",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sindkheda",
+      "name": "Sindkheda",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kanhergad-jalgaon",
+      "name": "Kanhergad (Jalgaon)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "khandragad",
+      "name": "Khandragad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "rajdeher-jalgaon",
+      "name": "Rajdeher (Jalgaon)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "trivenigad",
+      "name": "Trivenigad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "tondapur",
+      "name": "Tondapur",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "vichkhed",
+      "name": "Vichkhed",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mastgad",
+      "name": "Mastgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "erangal",
+      "name": "Erangal",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "adam-fort",
+      "name": "Adam Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "akrani-mahal",
+      "name": "Akrani Mahal",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "nandurbar-fort",
+      "name": "Nandurbar Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dahanu-fort",
+      "name": "Dahanu Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "agashi-kot",
+      "name": "Agashi Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dahisar-kot",
+      "name": "Dahisar Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "khatale-kot",
+      "name": "Khatale Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kital-kot",
+      "name": "Kital Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kore-kot",
+      "name": "Kore Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "chas-gadhi",
+      "name": "Chas Gadhi",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "wafgaon-fort",
+      "name": "Wafgaon Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "daulatmangal-fort",
+      "name": "Daulatmangal Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhivgad-karjat",
+      "name": "Bhivgad (Karjat)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "daulatgad",
+      "name": "Daulatgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "samrajgad",
+      "name": "Samrajgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "madgad",
+      "name": "Madgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mirgad",
+      "name": "Mirgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "agar-kot",
+      "name": "Agar Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "pachad-kot",
+      "name": "Pachad Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dushalgad",
+      "name": "Dushalgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kasardurg",
+      "name": "Kasardurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "machaldurg",
+      "name": "Machaldurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "navtedurg",
+      "name": "Navtedurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "padmanabhdurg",
+      "name": "Padmanabhdurg",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "miraj-fort",
+      "name": "Miraj Fort",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "juna-panhala",
+      "name": "Juna Panhala",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "dongaraigad",
+      "name": "Dongaraigad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mahimandangad",
+      "name": "Mahimandangad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "sadanandgad",
+      "name": "Sadanandgad",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "bhairavgad-sindhudurg",
+      "name": "Bhairavgad (Sindhudurg)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "songad-sindhudurg",
+      "name": "Songad (Sindhudurg)",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "mohol-kot",
+      "name": "Mohol Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "madha-kot",
+      "name": "Madha Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "firang-kot",
+      "name": "Firang Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    },
+    {
+      "slug": "kambe-kot",
+      "name": "Kambe Kot",
+      "before": 0,
+      "after": 0,
+      "candidate_count": 0,
+      "pin_added": false,
+      "note": "No sufficiently matched monument article"
+    }
+  ],
+  "photos_added": 13,
+  "map_pins_added": 7,
+  "with_two_photos": 203,
+  "remaining_photo_deficit": 313,
+  "scope": "Conservative metadata match and license check; not a visual or historical authentication.",
+  "total_records": 400
+}

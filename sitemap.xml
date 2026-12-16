@@ -6,23 +6,23 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/gallery</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/maps</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/districts</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/about</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/sources</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/tourism-brochure</loc>
@@ -771,9 +771,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/devgad-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/devgad-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/devgad-fort-a2def4c79d6a.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1201,9 +1204,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/indori-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/indori-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/indori-fort-ed7d2e98da8d.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1239,9 +1245,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/irshalgad/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/irshalgad.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/irshalgad-29739fb3b81c.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1609,9 +1618,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/kolaba-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/kolaba-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/kolaba-fort-5fbd07f7d92f.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1852,9 +1864,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/mahim-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/mahim-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/mahim-fort-8a57ac4acbba.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1915,9 +1930,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/mahipatgad/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/mahipatgad.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/mahipatgad-cf26ec8ccdbd.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1947,9 +1965,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/mahur-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/mahur-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/mahur-fort-a69f5a976774.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2254,9 +2275,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/naldurg-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/naldurg-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/naldurg-fort-7a3bb300ac30.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2286,9 +2310,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/narnala/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/narnala.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/narnala-1e4b40719638.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2481,9 +2508,12 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/paranda-fort/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/forts/paranda-fort.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/paranda-fort-03f526ed5093.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4409,7 +4439,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/bhudargad/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/v4-gallery/trek-a94f10a70568a3f9.webp</image:loc>
     </image:image>
@@ -4729,7 +4759,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/achala/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/v4-gallery/trek-cf0cb977be716357.webp</image:loc>
     </image:image>
@@ -4760,7 +4790,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/ahivant/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <image:image>
       <image:loc>https://swarajayexplorer.pages.dev/assets/images/v4-gallery/trek-7b596436a34472b5.webp</image:loc>
     </image:image>
@@ -5787,150 +5817,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/ahilyanagar/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/satara/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/solapur/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/akola/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/nashik/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/chhatrapati-sambhajinagar/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/palghar/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/raigad/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/chandrapur/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/mumbai-suburban/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/ratnagiri/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/thane/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/sindhudurg/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/pune/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/mumbai-city/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/kolhapur/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/amravati/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/nanded/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/dhule/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/sangli/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/dharashiv/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/jalgaon/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/nagpur/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/latur/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/gadchiroli/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/beed/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/bhandara/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/field-journal</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/unesco</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/fort-guides</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/forts-near-pune</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/forts-near-mumbai</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/forts-near-nashik</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/forts-near-chhatrapati-sambhajinagar</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/notebook</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://swarajayexplorer.pages.dev/sitemap</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://swarajayexplorer.pages.dev/forts/bhairavgad-shirpunje/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -5952,7 +5838,13 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/chandrapur-fort/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/chandrapur-fort-66f10bca424f.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/chandrapur-fort-687ce76f05ed.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/manikgad-chandrapur/</loc>
@@ -6044,7 +5936,10 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/bhavangad/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://swarajayexplorer.pages.dev/assets/images/commons-import/bhavangad-ab05260b7449.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/danda-fort/</loc>
@@ -6060,7 +5955,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/pathri-fort/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/manaranjan-fort/</loc>
@@ -6112,7 +6007,7 @@
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/vijaygad/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/forts/ramdurg/</loc>
@@ -6395,6 +6290,114 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/ahilyanagar/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/satara/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/solapur/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/akola/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/nashik/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/chhatrapati-sambhajinagar/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/palghar/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/raigad/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/chandrapur/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/mumbai-suburban/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/ratnagiri/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/thane/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/sindhudurg/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/pune/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/mumbai-city/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/kolhapur/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/amravati/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/nanded/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/dhule/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/sangli/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/dharashiv/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/jalgaon/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/nagpur/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/latur/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/gadchiroli/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/beed/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/bhandara/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://swarajayexplorer.pages.dev/districts/buldhana/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -6411,15 +6414,51 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://swarajayexplorer.pages.dev/districts/nandurbar/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://swarajayexplorer.pages.dev/districts/parbhani/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://swarajayexplorer.pages.dev/districts/wardha/</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/districts/nandurbar/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/field-journal</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/unesco</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/fort-guides</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/forts-near-pune</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/forts-near-mumbai</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/forts-near-nashik</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/forts-near-chhatrapati-sambhajinagar</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/notebook</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://swarajayexplorer.pages.dev/sitemap</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>

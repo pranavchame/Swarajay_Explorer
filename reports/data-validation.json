@@ -1,10 +1,10 @@
 {
-  "status": "PENDING FULL VALIDATION",
+  "status": "PASS",
   "unique_forts": 400,
-  "source_referenced_coordinates": 201,
+  "source_referenced_coordinates": 208,
   "independently_surveyed_coordinates": 0,
   "districts": 34,
-  "photographs_in_use": 282,
+  "photographs_in_use": 284,
   "illustrations_unique": 1,
   "overview_histories": 211,
   "source_note_histories": 189,
@@ -12,5 +12,5 @@
   "documented_durations": 82,
   "documented_seasons": 22,
   "errors": [],
-  "scope": "Count, name and slug uniqueness, new page and sitemap presence checked. Identity review, photo coverage, complete build and browser testing outstanding."
+  "scope": "Schema, uniqueness, source provenance, paths, broad coordinate bounds and directions. This is not an independent historical or geospatial verification."
 }

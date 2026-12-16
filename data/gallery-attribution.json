@@ -4213,6 +4213,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "65c8883d2539056bb2ba79f1679bb7e56854f614f2c0c0c8e9949d1041b920b0"
+    },
+    {
+      "slug": "devgad-fort",
+      "file": "assets/images/commons-import/devgad-fort-a2def4c79d6a.webp",
+      "thumbnail": "assets/images/commons-import/devgad-fort-a2def4c79d6a-600.webp",
+      "title": "File:Devgad Beach from a Hill.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Devgad_Beach_from_a_Hill.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Devgad_Beach_from_a_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Darshan Sawardekar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "One of the cleanliest beaches in Maharashtra in the Konkan region Devgad.",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "a2def4c79d6a306d4813c27dbe0b62259dc219bce3a82bf3c4ae2b1139597ca1",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Devgad_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "dhodap": [
@@ -6637,6 +6654,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "88ad7ddbccc29cee2f419b25430f42d8b7268bc0846aed614e68446ba616fe62"
+    },
+    {
+      "slug": "indori-fort",
+      "file": "assets/images/commons-import/indori-fort-ed7d2e98da8d.webp",
+      "thumbnail": "assets/images/commons-import/indori-fort-ed7d2e98da8d-600.webp",
+      "title": "File:Indori fort6.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indori_fort6.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Indori_fort6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Ccmarathe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Outline sketch of the Indori fort",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "ed7d2e98da8d1b0ff7098f77c651f5f2f6f0b711e7463a498d90f21816bf9341",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Indori_fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "indrai-fort": [
@@ -6847,6 +6881,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "7a8e6237a4a73e2c97dfb0e2c92598df194d6be30a801f0f94475ab638a3a6f3"
+    },
+    {
+      "slug": "irshalgad",
+      "file": "assets/images/commons-import/irshalgad-29739fb3b81c.webp",
+      "thumbnail": "assets/images/commons-import/irshalgad-29739fb3b81c-600.webp",
+      "title": "File:Irshal gad fort pinnacle.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Irshal_gad_fort_pinnacle.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Irshal_gad_fort_pinnacle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "sabarigiri18",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Irshalgad (07-07-07) Pinnacle just out of fog / clouds..",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "29739fb3b81ccb992cb45b67ec1eef3c9392401fe9655211432b6ef5324415df",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Irshalgad (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "jaigad-fort": [
@@ -9046,6 +9097,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "3d0784e8a6960f62f727b1a221a89af98d060ca694a5a13866afb94a93a0108f"
+    },
+    {
+      "slug": "kolaba-fort",
+      "file": "assets/images/commons-import/kolaba-fort-5fbd07f7d92f.webp",
+      "thumbnail": "assets/images/commons-import/kolaba-fort-5fbd07f7d92f-600.webp",
+      "title": "File:Kolabafort west side.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kolabafort_west_side.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kolabafort_west_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Abhiram Katta",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Kolaba fort - 1",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "5fbd07f7d92fd2678000f9ab068f62e19caeb9d1e561d3fc97dd62d1a6cf2d13",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Kolaba_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "konkan-diva-fort": [
@@ -10407,6 +10475,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "d0fd4e031a26f764967863fc159d4e82efb6085e58bebd7af85b82f907e560de"
+    },
+    {
+      "slug": "mahim-fort",
+      "file": "assets/images/commons-import/mahim-fort-8a57ac4acbba.webp",
+      "thumbnail": "assets/images/commons-import/mahim-fort-8a57ac4acbba-600.webp",
+      "title": "File:External view of Mahim Fort.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:External_view_of_Mahim_Fort.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/External_view_of_Mahim_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Aalokmjoshi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "This is a photo of ASI monument number",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "8a57ac4acbbaf19cd3d6448454851cafac92bda8ea3dbe2e9a71d68e11340e2b",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Mahim_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "mahimangad": [
@@ -10762,6 +10847,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "43d61e70dc7c4e4f07c3465634d5d22f16af87c8c95b5cd4188a49ef093eaf34"
+    },
+    {
+      "slug": "mahipatgad",
+      "file": "assets/images/commons-import/mahipatgad-cf26ec8ccdbd.webp",
+      "thumbnail": "assets/images/commons-import/mahipatgad-cf26ec8ccdbd-600.webp",
+      "title": "File:Mahipatgad1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahipatgad1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mahipatgad1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Ccmarathe",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "File:Mahipatgad1.jpg",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "cf26ec8ccdbd8994b7aded22137348840c8ab2f72eceb6c68c338ebc2d91c922",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Mahipatgad (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "mahuli": [
@@ -10928,6 +11030,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "56ae39f423d3d01a768b19c6a568f85a338458721b4aa2f17f86df6cd2d26ac5"
+    },
+    {
+      "slug": "mahur-fort",
+      "file": "assets/images/commons-import/mahur-fort-a69f5a976774.webp",
+      "thumbnail": "assets/images/commons-import/mahur-fort-a69f5a976774-600.webp",
+      "title": "File:Mahur temples and forts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahur_temples_and_forts.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mahur_temples_and_forts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "IamShree",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "All famous temples and forts in Mahur",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "a69f5a9767749e2f0c78f0b5a287d3758f336ba1ddbc0be73b9a022d2f685207",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Mahur_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "makrandgad": [
@@ -12665,6 +12784,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "d754ac853310a7ff7166f22afd0c5e2d599dbead2051c5be544a783abb5a55c3"
+    },
+    {
+      "slug": "naldurg-fort",
+      "file": "assets/images/commons-import/naldurg-fort-7a3bb300ac30.webp",
+      "thumbnail": "assets/images/commons-import/naldurg-fort-7a3bb300ac30-600.webp",
+      "title": "File:Naldurg Fort .jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Naldurg_Fort_.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Naldurg_Fort_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Thisiszakir",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Naldurg Fort: Out field built by Adil Shah during his period.",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "7a3bb300ac30c1eb4f31789745d9964141374a279a4403dd710a2f8bdd32d100",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Naldurg_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "narayangad": [
@@ -12838,6 +12974,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "60c93f8366f632250a3758a673a4130807604b32b86e98806ec2aef6300e0707"
+    },
+    {
+      "slug": "narnala",
+      "file": "assets/images/commons-import/narnala-1e4b40719638.webp",
+      "thumbnail": "assets/images/commons-import/narnala-1e4b40719638-600.webp",
+      "title": "File:Narnala (Marathi नरनाळा), also known as \"Shanur Fort\" photo by dhiraj hadole.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Narnala_(Marathi_%E0%A4%A8%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%B3%E0%A4%BE),_also_known_as_%22Shanur_Fort%22_photo_by_dhiraj_hadole.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Narnala_%28Marathi_%E0%A4%A8%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%B3%E0%A4%BE%29%2C_also_known_as_%22Shanur_Fort%22_photo_by_dhiraj_hadole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "dhiraj hadole",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Narnala (Marathi नरनाळा), also known as \"Shanur Fort\" photo by dhiraj hadole",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "1e4b4071963817ba051d451cd9ffb3f0ccbd8fbdf697d9f618f6f2db0b4b00ef",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Narnala (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "nhavigad": [
@@ -13994,6 +14147,23 @@
       "kind": "photograph",
       "modified": "Resized and converted to WebP",
       "file_sha256": "abbba9aab71cdb10b23193c32d47b027dbf35589fa3b696489c4a1083339bfde"
+    },
+    {
+      "slug": "paranda-fort",
+      "file": "assets/images/commons-import/paranda-fort-03f526ed5093.webp",
+      "thumbnail": "assets/images/commons-import/paranda-fort-03f526ed5093-600.webp",
+      "title": "File:Paranda-fort-1.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Paranda-fort-1.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Paranda-fort-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Indiaredefined",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Paranda fort hindu styled sculpture",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "03f526ed5093970595b1fbf7965a63498d101a86e75519c47f2662811bc802cb",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Paranda_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ],
   "pargadh": [
@@ -32993,6 +33163,61 @@
       "original_height": 4608,
       "sha256": "674e14edf233c5edaf336cd29a7257870b3b43b3ad0316f6fa0f3479448400af",
       "file_sha256": "f03bcd50de009ec64727210847c7e7a1729aeca0d2432eb7f62126dc04182831"
+    }
+  ],
+  "chandrapur-fort": [
+    {
+      "slug": "chandrapur-fort",
+      "file": "assets/images/commons-import/chandrapur-fort-66f10bca424f.webp",
+      "thumbnail": "assets/images/commons-import/chandrapur-fort-66f10bca424f-600.webp",
+      "title": "File:Chandrapur Jatpura Gate.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandrapur_Jatpura_Gate.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chandrapur_Jatpura_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Sushilghugul",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Jatpura Gate Chandrapur",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "66f10bca424f4b9718d59bd4b922db08adf3f0a0c61dd4b2e62386b7c9d3b380",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Chandrapur (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
+    },
+    {
+      "slug": "chandrapur-fort",
+      "file": "assets/images/commons-import/chandrapur-fort-687ce76f05ed.webp",
+      "thumbnail": "assets/images/commons-import/chandrapur-fort-687ce76f05ed-600.webp",
+      "title": "File:Chandrapur nila zadi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandrapur_nila_zadi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chandrapur_nila_zadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Boundless Tuber",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Chandrapur nila zadi",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "687ce76f05ed738cbe77edcaa6eac421eda8d425089c90e494b80ed14245a5ce",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Chandrapur (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
+    }
+  ],
+  "bhavangad": [
+    {
+      "slug": "bhavangad",
+      "file": "assets/images/commons-import/bhavangad-ab05260b7449.webp",
+      "thumbnail": "assets/images/commons-import/bhavangad-ab05260b7449-600.webp",
+      "title": "File:Bhavangadeshwar Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhavangadeshwar_Temple.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bhavangadeshwar_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artist": "Jaydeep Jagannath Thakur",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Lord Shiva Temple",
+      "kind": "photograph",
+      "modified": "Resized and converted to WebP",
+      "file_sha256": "ab05260b7449532ad6c716a0f2d500f42664e7894bed7113ca27b66737b5590c",
+      "identity_evidence": "https://en.wikipedia.org/wiki/Bhavangad_Fort (article or its Wikidata-linked Commons category; filename name-match)",
+      "review_status": "Metadata matched; visual review pending"
     }
   ]
 }
