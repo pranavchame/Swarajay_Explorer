@@ -1,4 +1,5 @@
 """Shared discovery, branding and notebook components."""
+from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import json, re
@@ -39,7 +40,9 @@ def toolsbar(pre):
 def fort_details(f,body):
     slug=escape(f['slug']); name=escape(f['name'],quote=True)
     body=body.replace('<div class="fort-actions">',f'<div class="fort-actions" data-record="{slug}" data-name="{name}">')
-    actions=f'<button class="outline-button" data-visited="{slug}" aria-pressed="false">Mark visited</button><a href="../../notebook.html?add={slug}#compare">Compare fort</a><a href="../../assets/share/{slug}.jpg" download>Download share card</a>'
+    actions=f'<button class="outline-button" data-visited="{slug}" aria-pressed="false">Mark visited</button><a href="../../notebook.html?add={slug}#compare">Compare fort</a>'
+    if (Path(__file__).resolve().parents[1] / 'assets' / 'share' / (f['slug'] + '.jpg')).is_file():
+        actions += f'<a href="../../assets/share/{slug}.jpg" download>Download share card</a>'
     body=body.replace('<p id="share-status"',actions+'<p id="share-status"')
     if f['latitude'] is None:body=body.replace(f'<a class="button" href="../../maps.html?fort={slug}">View on map ⌖</a>','')
     status='Basic record · research in progress' if not f.get('history') or f['image_kind']!='photograph' else 'Historical overview'
